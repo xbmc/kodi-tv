@@ -1605,6 +1605,22 @@
     "totaladdons": 2
   },
   {
+    "name": "Bumpaneer",
+    "slug": "bumpaneer",
+    "icon": "/images/authors/bumpaneer.webp",
+    "id": "Bumpaneer",
+    "addons": [
+      {
+        "id": "skin.unity",
+        "name": "Unity",
+        "slug": "skin.unity",
+        "icon": "/images/addons/omega/skin.unity/resources/icon.png",
+        "snippet": "A material skin for Kodi by Eddage"
+      }
+    ],
+    "totaladdons": 1
+  },
+  {
     "name": "byuu",
     "slug": "byuu",
     "icon": "/images/authors/byuu.webp",
@@ -2365,6 +2381,22 @@
     "totaladdons": 1
   },
   {
+    "name": "ddadam",
+    "slug": "ddadam",
+    "icon": "/images/authors/ddadam.webp",
+    "id": "ddadam",
+    "addons": [
+      {
+        "id": "skin.unity",
+        "name": "Unity",
+        "slug": "skin.unity",
+        "icon": "/images/addons/omega/skin.unity/resources/icon.png",
+        "snippet": "A material skin for Kodi by Eddage"
+      }
+    ],
+    "totaladdons": 1
+  },
+  {
     "name": "Dean Gardiner",
     "slug": "dean-gardiner",
     "icon": "/images/authors/dean-gardiner.webp",
@@ -2806,6 +2838,22 @@
         "slug": "script.module.future",
         "icon": "/images/addons/omega/script.module.future/resources/icon.png",
         "snippet": "Clean single-source support for Python 3 and 2"
+      }
+    ],
+    "totaladdons": 1
+  },
+  {
+    "name": "Eddage",
+    "slug": "eddage",
+    "icon": "/images/authors/eddage.webp",
+    "id": "Eddage",
+    "addons": [
+      {
+        "id": "skin.unity",
+        "name": "Unity",
+        "slug": "skin.unity",
+        "icon": "/images/addons/omega/skin.unity/resources/icon.png",
+        "snippet": "A material skin for Kodi by Eddage"
       }
     ],
     "totaladdons": 1
