@@ -5959,6 +5959,13 @@
         "snippet": "Optional helper for KarmaMole's Kodi skins: art colours, soft art, album spines, queue reordering and..."
       },
       {
+        "id": "script.program.ketepares",
+        "name": "Ketepares",
+        "slug": "script.program.ketepares",
+        "icon": "/images/addons/omega/script.program.ketepares/resources/icon.png",
+        "snippet": "Shut down Kodi or your device on a schedule"
+      },
+      {
         "id": "script.keymap",
         "name": "Keymap Editor",
         "slug": "script.keymap",
@@ -6414,7 +6421,7 @@
         "snippet": "Module providing access to youtube-dl video stream extraction"
       }
     ],
-    "totaladdons": 101
+    "totaladdons": 102
   },
   {
     "name": "PVR clients",
@@ -8301,6 +8308,13 @@
         "snippet": "Optional helper for KarmaMole's Kodi skins: art colours, soft art, album spines, queue reordering and..."
       },
       {
+        "id": "script.program.ketepares",
+        "name": "Ketepares",
+        "slug": "script.program.ketepares",
+        "icon": "/images/addons/omega/script.program.ketepares/resources/icon.png",
+        "snippet": "Shut down Kodi or your device on a schedule"
+      },
+      {
         "id": "script.kodi.android.update",
         "name": "Kodi Android Installer",
         "slug": "script.kodi.android.update",
@@ -8665,6 +8679,13 @@
         "snippet": "This add-on notifies you of stinger scenes in the current movie, popping up a notification..."
       },
       {
+        "id": "service.subtitles.subtitledb",
+        "name": "SubtitleDB",
+        "slug": "service.subtitles.subtitledb",
+        "icon": "/images/addons/omega/service.subtitles.subtitledb/resources/icon.png",
+        "snippet": "Subtitles from SubtitleDB"
+      },
+      {
         "id": "service.subsmangler",
         "name": "Subtitles Mangler",
         "slug": "service.subsmangler",
@@ -8868,7 +8889,7 @@
         "snippet": "Live stream of ZUN radio with the track now playing"
       }
     ],
-    "totaladdons": 127
+    "totaladdons": 129
   },
   {
     "name": "Skins",

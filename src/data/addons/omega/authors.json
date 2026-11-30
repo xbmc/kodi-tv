@@ -3040,13 +3040,6 @@
         "snippet": "Daily portuguese newspapper covers in Kodi"
       },
       {
-        "id": "screensaver.kaster",
-        "name": "Kaster",
-        "slug": "screensaver.kaster",
-        "icon": "/images/addons/omega/screensaver.kaster/resources/images/icon.png",
-        "snippet": "A chromecast-like screensaver for Kodi"
-      },
-      {
         "id": "plugin.video.nasa",
         "name": "Nasa",
         "slug": "plugin.video.nasa",
@@ -3089,7 +3082,7 @@
         "snippet": "xbmcswift2 is a small framework to ease development of KODI addons."
       }
     ],
-    "totaladdons": 9
+    "totaladdons": 8
   },
   {
     "name": "eracknaphobia",
@@ -4125,6 +4118,22 @@
     "totaladdons": 3
   },
   {
+    "name": "guss77",
+    "slug": "guss77",
+    "icon": "/images/authors/guss77.webp",
+    "id": "guss77",
+    "addons": [
+      {
+        "id": "screensaver.kaster",
+        "name": "Kaster",
+        "slug": "screensaver.kaster",
+        "icon": "/images/addons/omega/screensaver.kaster/resources/images/icon.png",
+        "snippet": "A chromecast-like screensaver for Kodi"
+      }
+    ],
+    "totaladdons": 1
+  },
+  {
     "name": "Gustavo Niemeyer",
     "slug": "gustavo-niemeyer",
     "icon": "/images/authors/gustavo-niemeyer.webp",
@@ -4829,6 +4838,13 @@
     "id": "jairamrb.com",
     "addons": [
       {
+        "id": "script.program.ketepares",
+        "name": "Ketepares",
+        "slug": "script.program.ketepares",
+        "icon": "/images/addons/omega/script.program.ketepares/resources/icon.png",
+        "snippet": "Shut down Kodi or your device on a schedule"
+      },
+      {
         "id": "script.program.quicksync",
         "name": "QuickSync",
         "slug": "script.program.quicksync",
@@ -4836,7 +4852,7 @@
         "snippet": "Scan your libraries for new content"
       }
     ],
-    "totaladdons": 1
+    "totaladdons": 2
   },
   {
     "name": "jakz",
