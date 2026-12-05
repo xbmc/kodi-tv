@@ -23,7 +23,7 @@ const SANDBOX = "allow-scripts allow-popups allow-popups-to-escape-sandbox";
 
 // Chromium loads display:none iframes eagerly, so a slot hidden at this
 // breakpoint would still run ad code and count unseen impressions. The tag is
-// only written into the iframe once the slot is rendered (has client rects).
+// only written into the iframe while the slot is rendered (has client rects).
 function isRendered(element: Element) {
   return element.getClientRects().length > 0;
 }
@@ -38,19 +38,17 @@ function BannerSlot({ placement, tag, className }: BannerSlotProps) {
       return undefined;
     }
 
-    const show = () => {
-      if (!isRendered(slot)) {
-        return;
-      }
-      setBannerDocument(buildBannerDocument(tag));
-      window.removeEventListener("resize", show);
+    // Load the tag while the slot is rendered and unload it when a resize
+    // hides it, so a slot that crosses a breakpoint stops running ad code.
+    const sync = () => {
+      setBannerDocument(isRendered(slot) ? buildBannerDocument(tag) : undefined);
     };
 
-    const frame = window.requestAnimationFrame(show);
-    window.addEventListener("resize", show);
+    const frame = window.requestAnimationFrame(sync);
+    window.addEventListener("resize", sync);
     return () => {
       window.cancelAnimationFrame(frame);
-      window.removeEventListener("resize", show);
+      window.removeEventListener("resize", sync);
     };
   }, [tag]);
 

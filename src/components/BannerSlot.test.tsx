@@ -36,7 +36,7 @@ describe("BannerSlot", () => {
     });
   });
 
-  it("does not load the tag while the slot is hidden", async () => {
+  it("loads the tag only while the slot is rendered", async () => {
     const rects = mockRendered(false);
     render(<BannerSlot placement="sidebar" tag={TAG} />);
     const frame = screen.getByTitle("Advertisement");
@@ -49,6 +49,13 @@ describe("BannerSlot", () => {
 
     await waitFor(() => {
       expect(frame.getAttribute("srcdoc")).toContain(TAG);
+    });
+
+    rects.mockReturnValue({ length: 0 } as DOMRectList);
+    window.dispatchEvent(new Event("resize"));
+
+    await waitFor(() => {
+      expect(frame).not.toHaveAttribute("srcdoc");
     });
   });
 
