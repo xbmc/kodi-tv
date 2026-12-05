@@ -28,12 +28,16 @@ const bannerTags = getBannerTags();
   title={`Your Kodi ${platformName} download is starting`}
   breadcrumbs={`${platformName} Download Started | Downloads`}
 >
-  <BannerSlot
-    placement="leaderboard"
-    tag={bannerTags.leaderboard}
-    client:load
-    className="mb-8 hidden lg:block"
-  />
+  {
+    bannerTags.leaderboard && (
+      <BannerSlot
+        placement="leaderboard"
+        tag={bannerTags.leaderboard}
+        client:load
+        className="mb-8 hidden lg:block"
+      />
+    )
+  }
   <section class="grid grid-cols-1 gap-8 2xl:grid-cols-[minmax(0,1fr)_360px]">
     <div class="space-y-6">
       <div class="rounded-lg border border-kodi/15 bg-kodi-surface-light p-6">
@@ -106,16 +110,24 @@ const bannerTags = getBannerTags();
         </a>
       </div>
 
-      <BannerSlot
-        placement="inline"
-        tag={bannerTags.inline}
-        client:load
-        className={bannerTags.sidebar ? "2xl:hidden" : undefined}
-      />
+      {
+        bannerTags.inline && (
+          <BannerSlot
+            placement="inline"
+            tag={bannerTags.inline}
+            client:load
+            className={bannerTags.sidebar ? "2xl:hidden" : undefined}
+          />
+        )
+      }
     </div>
 
     <aside class="hidden space-y-5 2xl:block">
-      <BannerSlot placement="sidebar" tag={bannerTags.sidebar} client:load />
+      {
+        bannerTags.sidebar && (
+          <BannerSlot placement="sidebar" tag={bannerTags.sidebar} client:load />
+        )
+      }
       <div class="rounded-lg border border-kodi/15 bg-white p-5">
         <h2 class="font-display text-xl font-bold text-kodi-darker">
           Official download
