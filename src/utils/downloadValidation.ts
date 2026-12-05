@@ -1,7 +1,7 @@
 const receiptBinaryPathPattern = /\.(exe|dmg|apk|deb|ipk)$/i;
 const fallbackReceiptDownloadName = "Kodi download";
 
-export function isAllowedReceiptDownloadUrl(url?: string | null) {
+export function isAllowedReceiptDownloadUrl(url?: string | null): url is string {
   if (!url) {
     return false;
   }

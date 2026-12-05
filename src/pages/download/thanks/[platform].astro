@@ -112,34 +112,12 @@ const howToUrl = `/download/${platform}`;
   </section>
 
   <script>
-    import {
-      getReceiptDownloadName,
-      isAllowedReceiptDownloadUrl,
-    } from "../../../utils/downloadValidation";
+    import { applyReceiptDownload } from "../../../utils/downloadReceipt";
 
-    const params = new URLSearchParams(window.location.search);
-    const downloadUrl = params.get("url");
-    const title = document.getElementById("download-title");
-    const copy = document.getElementById("download-copy");
-    const link = document.getElementById("download-link");
-    const safeDownloadUrl = isAllowedReceiptDownloadUrl(downloadUrl)
-      ? downloadUrl
-      : null;
-
-    if (safeDownloadUrl) {
-      const downloadName = getReceiptDownloadName(safeDownloadUrl);
-      title.textContent = `${downloadName} is ready`;
-      copy.textContent =
-        "Select the download button to save the file from official Kodi mirrors.";
-      link.textContent = `Download ${downloadName}`;
-      link.href = safeDownloadUrl;
-    } else if (downloadUrl) {
-      title.textContent = "Choose a Kodi download";
-      copy.textContent =
-        "This link does not point to an official Kodi mirror file. Choose a download instead.";
-    } else {
-      title.textContent = "Choose a Kodi download";
-      copy.textContent = "No download file was selected. Choose a download instead.";
-    }
+    applyReceiptDownload(new URLSearchParams(window.location.search).get("url"), {
+      title: document.getElementById("download-title"),
+      copy: document.getElementById("download-copy"),
+      link: document.getElementById("download-link") as HTMLAnchorElement,
+    });
   </script>
 </BaseLayout>
