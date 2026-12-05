@@ -3,6 +3,7 @@ import { getCollection } from "astro:content";
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import { Distribution } from "../../components/Distribution";
 import { optimizeImagePath } from "../../utils/images";
+import { getBannerTags } from "../../utils/bannerTags";
 
 const slugify = (await import("slugify")).default;
 
@@ -24,6 +25,7 @@ const { dist } = Astro.props;
 const distData = dist as any;
 const optimizedIcon = await optimizeImagePath(distData.icon);
 const optimizedDist = { ...distData, icon: optimizedIcon };
+const bannerTags = getBannerTags();
 ---
 
 <!-- Google tag (gtag.js) -->
@@ -43,5 +45,5 @@ const optimizedDist = { ...distData, icon: optimizedIcon };
   title={"Downloads for " + distData.name}
   breadcrumbs={distData.name + " | Downloads"}
 >
-  <Distribution dist={optimizedDist} client:load />
+  <Distribution dist={optimizedDist} bannerTags={bannerTags} client:load />
 </BaseLayout>
