@@ -2,6 +2,8 @@
 import { getCollection } from "astro:content";
 import BaseLayout from "../../../layouts/BaseLayout.astro";
 import { getPlatformDisplayName } from "../../../utils/downloads";
+import { getBannerTags } from "../../../utils/bannerTags";
+import { BannerSlot } from "../../../components/BannerSlot";
 
 export async function getStaticPaths() {
   const distributions = await getCollection("distributions");
@@ -19,12 +21,23 @@ export async function getStaticPaths() {
 const { platform } = Astro.params;
 const platformName = getPlatformDisplayName(platform);
 const howToUrl = `/download/${platform}`;
+const bannerTags = getBannerTags();
 ---
 
 <BaseLayout
   title={`Your Kodi ${platformName} download is starting`}
   breadcrumbs={`${platformName} Download Started | Downloads`}
 >
+  {
+    bannerTags.leaderboard && (
+      <BannerSlot
+        placement="leaderboard"
+        tag={bannerTags.leaderboard}
+        client:load
+        className="mb-8 hidden lg:block"
+      />
+    )
+  }
   <section class="grid grid-cols-1 gap-8 2xl:grid-cols-[minmax(0,1fr)_360px]">
     <div class="space-y-6">
       <div class="rounded-lg border border-kodi/15 bg-kodi-surface-light p-6">
@@ -96,9 +109,25 @@ const howToUrl = `/download/${platform}`;
           </p>
         </a>
       </div>
+
+      {
+        bannerTags.inline && (
+          <BannerSlot
+            placement="inline"
+            tag={bannerTags.inline}
+            client:load
+            className={bannerTags.sidebar ? "2xl:hidden" : undefined}
+          />
+        )
+      }
     </div>
 
     <aside class="hidden space-y-5 2xl:block">
+      {
+        bannerTags.sidebar && (
+          <BannerSlot placement="sidebar" tag={bannerTags.sidebar} client:load />
+        )
+      }
       <div class="rounded-lg border border-kodi/15 bg-white p-5">
         <h2 class="font-display text-xl font-bold text-kodi-darker">
           Official download
