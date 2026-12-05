@@ -1,9 +1,12 @@
 import React from "react";
 import { DefaultLayout } from "./Layout";
 import ReleasesTabs from "./ReleasesTabs";
+import { BannerSlot } from "./BannerSlot";
 
 function Distribution(props) {
   const dist = props.dist;
+  const bannerTags = props.bannerTags ?? {};
+  const hasSidebar = Boolean(bannerTags.sidebar);
   let preview = false;
   if (props.preview != undefined) {
     preview = props.preview;
@@ -15,6 +18,11 @@ function Distribution(props) {
 
   return (
     <DefaultLayout frontmatter={frontmatter} preview={preview}>
+      <BannerSlot
+        placement="leaderboard"
+        tag={bannerTags.leaderboard}
+        className="mb-6 hidden md:block"
+      />
       <div className="grid grid-cols-1 gap-6 md:grid-cols-12">
         <div className="col-span-1 md:col-span-2">
           <img
@@ -26,13 +34,33 @@ function Distribution(props) {
             decoding="async"
           />
         </div>
-        <div className="col-span-1 md:col-span-10">
+        <div
+          className={
+            hasSidebar
+              ? "col-span-1 md:col-span-10 2xl:col-span-7"
+              : "col-span-1 md:col-span-10"
+          }
+        >
           <span className="prose prose-blue">
             If you need extra help, checkout our{" "}
             <a href={dist.howto}>"How To" Guide</a> for {dist.name}.
           </span>
           <ReleasesTabs platform={dist.name} releases={dist.releases} />
+          <BannerSlot
+            placement="inline"
+            tag={bannerTags.inline}
+            className={hasSidebar ? "mt-8 2xl:hidden" : "mt-8"}
+          />
         </div>
+        {hasSidebar && (
+          <aside className="hidden 2xl:col-span-3 2xl:block">
+            <BannerSlot
+              placement="sidebar"
+              tag={bannerTags.sidebar}
+              className="sticky top-6"
+            />
+          </aside>
+        )}
       </div>
     </DefaultLayout>
   );
