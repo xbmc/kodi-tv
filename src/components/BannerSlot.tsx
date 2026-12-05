@@ -26,15 +26,17 @@ function BannerSlot({ placement, tag, className }: BannerSlotProps) {
   const { width, height } = BANNER_SIZES[placement];
 
   return (
-    <section
-      aria-label="Advertisement"
+    <div
       data-banner-placement={placement}
       className={cn(
         "overflow-hidden rounded-lg border border-dashed border-gray-300 bg-gray-50 p-4",
         className,
       )}
     >
-      <p className="mb-3 text-center text-xs font-semibold uppercase tracking-wide text-gray-500">
+      <p
+        aria-hidden="true"
+        className="mb-3 text-center text-xs font-semibold uppercase tracking-wide text-gray-500"
+      >
         Advertisement
       </p>
       <iframe
@@ -48,7 +50,7 @@ function BannerSlot({ placement, tag, className }: BannerSlotProps) {
         className="mx-auto block max-w-full border-0"
         style={{ height }}
       />
-    </section>
+    </div>
   );
 }
 

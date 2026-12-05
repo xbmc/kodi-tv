@@ -16,7 +16,6 @@ describe("BannerSlot", () => {
   it("renders the tag in a sandboxed iframe sized for the placement", () => {
     render(<BannerSlot placement="leaderboard" tag={TAG} />);
 
-    expect(screen.getByLabelText("Advertisement")).toBeInTheDocument();
     const frame = screen.getByTitle("Advertisement");
     expect(frame.tagName).toBe("IFRAME");
     expect(frame).toHaveAttribute("width", "728");
@@ -28,9 +27,9 @@ describe("BannerSlot", () => {
     render(<BannerSlot placement="sidebar" tag={TAG} />);
     const sandbox = screen.getByTitle("Advertisement").getAttribute("sandbox");
 
-    expect(sandbox).toContain("allow-scripts");
-    expect(sandbox).not.toContain("allow-same-origin");
-    expect(sandbox).not.toContain("allow-top-navigation");
+    expect(sandbox).toBe(
+      "allow-scripts allow-popups allow-popups-to-escape-sandbox",
+    );
   });
 });
 
