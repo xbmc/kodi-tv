@@ -16,13 +16,17 @@ export function applyReceiptDownload(
   downloadUrl: string | null,
   { title, copy, link }: ReceiptElements,
 ) {
-  if (isAllowedReceiptDownloadUrl(downloadUrl)) {
-    const downloadName = getReceiptDownloadName(downloadUrl);
+  const safeDownloadUrl = isAllowedReceiptDownloadUrl(downloadUrl)
+    ? downloadUrl
+    : null;
+
+  if (safeDownloadUrl) {
+    const downloadName = getReceiptDownloadName(safeDownloadUrl);
     title.textContent = `${downloadName} is ready`;
     copy.textContent =
       "Select the download button to save the file from official Kodi mirrors.";
     link.textContent = `Download ${downloadName}`;
-    link.href = downloadUrl;
+    link.href = safeDownloadUrl;
     return;
   }
 
@@ -30,4 +34,6 @@ export function applyReceiptDownload(
   copy.textContent = downloadUrl
     ? "This link does not point to an official Kodi mirror file. Choose a download instead."
     : "No download file was selected. Choose a download instead.";
+  link.textContent = "Choose a download";
+  link.href = "/download";
 }

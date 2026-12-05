@@ -10,7 +10,7 @@ beforeEach(() => {
   vi.useFakeTimers();
   document.body.innerHTML = `
     <h1 id="title"></h1><p id="copy"></p>
-    <a id="link" href="/download">Choose a download</a>`;
+    <a id="link" href="https://stale.example/old.exe">Stale label</a>`;
   elements = {
     title: document.getElementById("title")!,
     copy: document.getElementById("copy")!,
@@ -29,6 +29,9 @@ describe("applyReceiptDownload", () => {
     expect(elements.link.getAttribute("href")).toBe(MIRROR);
     expect(elements.link.textContent).toBe("Download kodi-22.0-Piers-x64.exe");
     expect(elements.title.textContent).toBe("kodi-22.0-Piers-x64.exe is ready");
+    expect(elements.copy.textContent).toBe(
+      "Select the download button to save the file from official Kodi mirrors.",
+    );
     // The old page injected a hidden download iframe after 250ms.
     vi.advanceTimersByTime(5000);
     expect(document.querySelectorAll("iframe")).toHaveLength(0);
@@ -44,12 +47,14 @@ describe("applyReceiptDownload", () => {
 
     expect(elements.link.getAttribute("href")).toBe("/download");
     expect(elements.title.textContent).toBe("Choose a Kodi download");
-    expect(elements.copy.textContent).toContain("official Kodi mirror");
+    expect(elements.copy.textContent).toBe(
+      "This link does not point to an official Kodi mirror file. Choose a download instead.",
+    );
     expect(elements.link.textContent).toBe("Choose a download");
   });
 
-  it("asks for a choice when no file was selected", () => {
-    applyReceiptDownload(null, elements);
+  it.each([null, ""])("asks for a choice when no file was selected (%j)", url => {
+    applyReceiptDownload(url, elements);
 
     expect(elements.link.getAttribute("href")).toBe("/download");
     expect(elements.copy.textContent).toBe(
