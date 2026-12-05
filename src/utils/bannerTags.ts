@@ -36,10 +36,12 @@ export function getBannerTags(
 
 // Wraps a provider's tag in a minimal document for an iframe srcdoc.
 // Links open in a new tab because the sandbox blocks top navigation.
+// The frame has an opaque origin: tags that need cookies, storage or access
+// to the parent page will not serve. Use absolute URLs in tags.
 export function buildBannerDocument(tag: string): string {
   return [
     "<!doctype html>",
-    '<html><head><meta charset="utf-8"><base target="_blank">',
+    '<html lang="en"><head><meta charset="utf-8"><base target="_blank">',
     "<style>html,body{margin:0;padding:0;overflow:hidden;background:transparent}",
     "body{display:flex;align-items:center;justify-content:center;min-height:100vh}</style>",
     `</head><body>${tag}</body></html>`,
