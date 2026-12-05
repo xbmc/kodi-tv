@@ -38,8 +38,10 @@ variable holds an ad network's banner tag (set them in the Netlify site settings
 
 Tags run in a sandboxed iframe with an opaque origin. Ad code cannot read the
 page or redirect it, but it also gets no cookies or storage, so tags that need
-them will not serve. Use absolute URLs in tags. A slot loads its tag only while
-its breakpoint shows it (not `display: none`), including below the fold. The `Cross-Origin-Opener-Policy` header for `/download/*` in
+them will not serve. Use absolute URLs in tags. A slot writes its tag only while
+its breakpoint shows it (not `display: none`). The iframe is lazy, so the
+browser may wait to run a tag until the slot nears the viewport. The
+`Cross-Origin-Opener-Policy` header for `/download/*` in
 `static/_headers` stops ad popups from redirecting the page; add the same header
 to any other path that shows a banner slot.
 
