@@ -75,17 +75,29 @@ function BannerSlot({ placement, tag, className }: BannerSlotProps) {
       >
         Advertisement
       </p>
-      <iframe
-        title="Advertisement"
-        srcDoc={bannerDocument}
-        sandbox={SANDBOX}
-        width={width}
-        height={height}
-        loading="lazy"
-        scrolling="no"
-        className="mx-auto block max-w-full border-0"
-        style={{ height }}
-      />
+      {/* The iframe is mounted only while the slot is rendered and dropped
+          when it is hidden. Toggling srcdoc on one frame would navigate it
+          and could add entries to the tab's Back history. The placeholder
+          keeps the slot's height so the page does not shift. */}
+      {bannerDocument ? (
+        <iframe
+          title="Advertisement"
+          srcDoc={bannerDocument}
+          sandbox={SANDBOX}
+          width={width}
+          height={height}
+          loading="lazy"
+          scrolling="no"
+          className="mx-auto block max-w-full border-0"
+          style={{ height }}
+        />
+      ) : (
+        <div
+          data-banner-placeholder
+          className="mx-auto max-w-full"
+          style={{ width, height }}
+        />
+      )}
     </div>
   );
 }
