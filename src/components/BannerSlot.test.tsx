@@ -27,43 +27,49 @@ describe("BannerSlot", () => {
     mockRendered(true);
     render(<BannerSlot placement="leaderboard" tag={TAG} />);
 
-    const frame = screen.getByTitle("Advertisement");
+    const frame = await screen.findByTitle("Advertisement");
     expect(frame.tagName).toBe("IFRAME");
     expect(frame).toHaveAttribute("width", "728");
     expect(frame).toHaveAttribute("height", "90");
-    await waitFor(() => {
-      expect(frame.getAttribute("srcdoc")).toContain(TAG);
-    });
+    expect(frame.getAttribute("srcdoc")).toContain(TAG);
   });
 
-  it("loads the tag only while the slot is rendered", async () => {
+  it("mounts the iframe only while the slot is rendered", async () => {
     const rects = mockRendered(false);
-    render(<BannerSlot placement="sidebar" tag={TAG} />);
-    const frame = screen.getByTitle("Advertisement");
+    const { container } = render(<BannerSlot placement="sidebar" tag={TAG} />);
 
     await waitFor(() => expect(rects).toHaveBeenCalled());
-    expect(frame).not.toHaveAttribute("srcdoc");
+    expect(screen.queryByTitle("Advertisement")).toBeNull();
+    const placeholder = container.querySelector("[data-banner-placeholder]");
+    expect(placeholder).toHaveStyle({ width: "300px", height: "250px" });
 
     rects.mockReturnValue({ length: 1 } as DOMRectList);
     window.dispatchEvent(new Event("resize"));
 
-    await waitFor(() => {
-      expect(frame.getAttribute("srcdoc")).toContain(TAG);
-    });
+    const frame = await screen.findByTitle("Advertisement");
+    expect(frame.getAttribute("srcdoc")).toContain(TAG);
 
     rects.mockReturnValue({ length: 0 } as DOMRectList);
     window.dispatchEvent(new Event("resize"));
 
     await waitFor(() => {
-      expect(frame).not.toHaveAttribute("srcdoc");
+      expect(screen.queryByTitle("Advertisement")).toBeNull();
     });
+    expect(frame.isConnected).toBe(false);
+
+    rects.mockReturnValue({ length: 1 } as DOMRectList);
+    window.dispatchEvent(new Event("resize"));
+
+    const remounted = await screen.findByTitle("Advertisement");
+    expect(remounted).not.toBe(frame);
   });
 
-  it("never grants same-origin or top navigation to ad code", () => {
+  it("never grants same-origin or top navigation to ad code", async () => {
+    mockRendered(true);
     render(<BannerSlot placement="sidebar" tag={TAG} />);
-    const sandbox = screen.getByTitle("Advertisement").getAttribute("sandbox");
+    const frame = await screen.findByTitle("Advertisement");
 
-    expect(sandbox).toBe(
+    expect(frame.getAttribute("sandbox")).toBe(
       "allow-scripts allow-popups allow-popups-to-escape-sandbox",
     );
   });
