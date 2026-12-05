@@ -114,10 +114,16 @@ const howToUrl = `/download/${platform}`;
   <script>
     import { applyReceiptDownload } from "../../../utils/downloadReceipt";
 
-    applyReceiptDownload(new URLSearchParams(window.location.search).get("url"), {
-      title: document.getElementById("download-title"),
-      copy: document.getElementById("download-copy"),
-      link: document.getElementById("download-link") as HTMLAnchorElement,
-    });
+    const title = document.getElementById("download-title");
+    const copy = document.getElementById("download-copy");
+    const link = document.getElementById("download-link");
+
+    if (title && copy && link instanceof HTMLAnchorElement) {
+      applyReceiptDownload(new URLSearchParams(window.location.search).get("url"), {
+        title,
+        copy,
+        link,
+      });
+    }
   </script>
 </BaseLayout>

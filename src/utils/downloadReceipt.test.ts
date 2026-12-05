@@ -1,12 +1,13 @@
-import { beforeEach, describe, expect, it } from "vitest";
+import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { applyReceiptDownload, type ReceiptElements } from "./downloadReceipt";
 
 const MIRROR =
-  "https://mirrors.kodi.tv/releases/windows/win64/kodi-22.0-Piers-x64.exe";
+  "https://mirrors.kodi.tv/releases/windows/win64/kodi-22.0-Piers-x64.exe?https=1";
 
 let elements: ReceiptElements;
 
 beforeEach(() => {
+  vi.useFakeTimers();
   document.body.innerHTML = `
     <h1 id="title"></h1><p id="copy"></p>
     <a id="link" href="/download">Choose a download</a>`;
@@ -17,6 +18,10 @@ beforeEach(() => {
   };
 });
 
+afterEach(() => {
+  vi.useRealTimers();
+});
+
 describe("applyReceiptDownload", () => {
   it("points the link at a valid mirror file without starting a download", () => {
     applyReceiptDownload(MIRROR, elements);
@@ -24,6 +29,8 @@ describe("applyReceiptDownload", () => {
     expect(elements.link.getAttribute("href")).toBe(MIRROR);
     expect(elements.link.textContent).toBe("Download kodi-22.0-Piers-x64.exe");
     expect(elements.title.textContent).toBe("kodi-22.0-Piers-x64.exe is ready");
+    // The old page injected a hidden download iframe after 250ms.
+    vi.advanceTimersByTime(5000);
     expect(document.querySelectorAll("iframe")).toHaveLength(0);
   });
 
@@ -38,6 +45,7 @@ describe("applyReceiptDownload", () => {
     expect(elements.link.getAttribute("href")).toBe("/download");
     expect(elements.title.textContent).toBe("Choose a Kodi download");
     expect(elements.copy.textContent).toContain("official Kodi mirror");
+    expect(elements.link.textContent).toBe("Choose a download");
   });
 
   it("asks for a choice when no file was selected", () => {
@@ -47,5 +55,7 @@ describe("applyReceiptDownload", () => {
     expect(elements.copy.textContent).toBe(
       "No download file was selected. Choose a download instead.",
     );
+    expect(elements.title.textContent).toBe("Choose a Kodi download");
+    expect(elements.link.textContent).toBe("Choose a download");
   });
 });
