@@ -15,7 +15,10 @@ interface BannerSlotProps {
 // The tag runs in a sandboxed iframe without allow-same-origin, so ad code
 // gets an opaque origin: it cannot read this page, its cookies or storage,
 // and it cannot navigate the page away (no allow-top-navigation). Popups are
-// allowed so ad clicks can open the advertiser in a new tab.
+// allowed so ad clicks can open the advertiser in a new tab. A popup keeps a
+// window.opener link to this page; the Cross-Origin-Opener-Policy header on
+// /download/* (static/_headers) cuts it. Add that header to any other path
+// that renders a BannerSlot.
 const SANDBOX = "allow-scripts allow-popups allow-popups-to-escape-sandbox";
 
 function BannerSlot({ placement, tag, className }: BannerSlotProps) {
@@ -29,7 +32,7 @@ function BannerSlot({ placement, tag, className }: BannerSlotProps) {
     <div
       data-banner-placement={placement}
       className={cn(
-        "overflow-hidden rounded-lg border border-dashed border-gray-300 bg-gray-50 p-4",
+        "overflow-hidden rounded-lg border border-dashed border-gray-300 bg-gray-50 p-2 sm:p-4",
         className,
       )}
     >

@@ -28,13 +28,13 @@ const bannerTags = getBannerTags();
   title={`Your Kodi ${platformName} download is starting`}
   breadcrumbs={`${platformName} Download Started | Downloads`}
 >
+  <BannerSlot
+    placement="leaderboard"
+    tag={bannerTags.leaderboard}
+    className="mb-8 hidden lg:block"
+  />
   <section class="grid grid-cols-1 gap-8 2xl:grid-cols-[minmax(0,1fr)_360px]">
     <div class="space-y-6">
-      <BannerSlot
-        placement="leaderboard"
-        tag={bannerTags.leaderboard}
-        className="hidden lg:block"
-      />
       <div class="rounded-lg border border-kodi/15 bg-kodi-surface-light p-6">
         <p
           class="font-display text-sm font-semibold uppercase tracking-wide text-kodi"
