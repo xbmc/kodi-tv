@@ -21,9 +21,15 @@ export const BANNER_SIZES: Record<
   inline: { width: 300, height: 250 },
 };
 
-export function getBannerTags(
-  env: Record<string, unknown> = import.meta.env,
-): BannerTags {
+// Vite and Astro replace env values by their full static name, so each key is
+// read explicitly rather than looked up dynamically on import.meta.env.
+const BUILD_ENV: Record<string, unknown> = {
+  BANNER_TAG_LEADERBOARD: import.meta.env.BANNER_TAG_LEADERBOARD,
+  BANNER_TAG_SIDEBAR: import.meta.env.BANNER_TAG_SIDEBAR,
+  BANNER_TAG_INLINE: import.meta.env.BANNER_TAG_INLINE,
+};
+
+export function getBannerTags(env: Record<string, unknown> = BUILD_ENV): BannerTags {
   const tags: BannerTags = {};
   for (const [placement, key] of Object.entries(BANNER_TAG_ENV_KEYS)) {
     const value = env[key];

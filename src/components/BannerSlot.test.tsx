@@ -1,26 +1,55 @@
 import React from "react";
-import { render, screen } from "@testing-library/react";
-import { describe, expect, it } from "vitest";
+import { render, screen, waitFor } from "@testing-library/react";
+import { afterEach, describe, expect, it, vi } from "vitest";
 import { BannerSlot } from "./BannerSlot";
 import { buildBannerDocument, getBannerTags } from "../utils/bannerTags";
 
 const TAG =
   '<a href="https://ads.example.com"><img src="https://ads.example.com/b.png" alt=""></a>';
 
+function mockRendered(rendered: boolean) {
+  return vi
+    .spyOn(Element.prototype, "getClientRects")
+    .mockReturnValue({ length: rendered ? 1 : 0 } as DOMRectList);
+}
+
 describe("BannerSlot", () => {
+  afterEach(() => {
+    vi.restoreAllMocks();
+  });
+
   it("renders nothing without a tag", () => {
     const { container } = render(<BannerSlot placement="inline" />);
     expect(container).toBeEmptyDOMElement();
   });
 
-  it("renders the tag in a sandboxed iframe sized for the placement", () => {
+  it("renders the tag in a sandboxed iframe sized for the placement", async () => {
+    mockRendered(true);
     render(<BannerSlot placement="leaderboard" tag={TAG} />);
 
     const frame = screen.getByTitle("Advertisement");
     expect(frame.tagName).toBe("IFRAME");
     expect(frame).toHaveAttribute("width", "728");
     expect(frame).toHaveAttribute("height", "90");
-    expect(frame.getAttribute("srcdoc")).toContain(TAG);
+    await waitFor(() => {
+      expect(frame.getAttribute("srcdoc")).toContain(TAG);
+    });
+  });
+
+  it("does not load the tag while the slot is hidden", async () => {
+    const rects = mockRendered(false);
+    render(<BannerSlot placement="sidebar" tag={TAG} />);
+    const frame = screen.getByTitle("Advertisement");
+
+    await waitFor(() => expect(rects).toHaveBeenCalled());
+    expect(frame).not.toHaveAttribute("srcdoc");
+
+    rects.mockReturnValue({ length: 1 } as DOMRectList);
+    window.dispatchEvent(new Event("resize"));
+
+    await waitFor(() => {
+      expect(frame.getAttribute("srcdoc")).toContain(TAG);
+    });
   });
 
   it("never grants same-origin or top navigation to ad code", () => {

@@ -31,6 +31,7 @@ const bannerTags = getBannerTags();
   <BannerSlot
     placement="leaderboard"
     tag={bannerTags.leaderboard}
+    client:load
     className="mb-8 hidden lg:block"
   />
   <section class="grid grid-cols-1 gap-8 2xl:grid-cols-[minmax(0,1fr)_360px]">
@@ -108,12 +109,13 @@ const bannerTags = getBannerTags();
       <BannerSlot
         placement="inline"
         tag={bannerTags.inline}
+        client:load
         className={bannerTags.sidebar ? "2xl:hidden" : undefined}
       />
     </div>
 
     <aside class="hidden space-y-5 2xl:block">
-      <BannerSlot placement="sidebar" tag={bannerTags.sidebar} />
+      <BannerSlot placement="sidebar" tag={bannerTags.sidebar} client:load />
       <div class="rounded-lg border border-kodi/15 bg-white p-5">
         <h2 class="font-display text-xl font-bold text-kodi-darker">
           Official download

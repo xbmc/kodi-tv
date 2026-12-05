@@ -1,4 +1,4 @@
-import React from "react";
+import React, { useEffect, useRef, useState } from "react";
 import { cn } from "@/lib/utils";
 import {
   BANNER_SIZES,
@@ -21,18 +21,53 @@ interface BannerSlotProps {
 // that renders a BannerSlot.
 const SANDBOX = "allow-scripts allow-popups allow-popups-to-escape-sandbox";
 
+// Chromium loads display:none iframes eagerly, so a slot hidden at this
+// breakpoint would still run ad code and count unseen impressions. The tag is
+// only written into the iframe once the slot is rendered (has client rects).
+function isRendered(element: Element) {
+  return element.getClientRects().length > 0;
+}
+
 function BannerSlot({ placement, tag, className }: BannerSlotProps) {
+  const slotRef = useRef<HTMLDivElement>(null);
+  const [bannerDocument, setBannerDocument] = useState<string>();
+
+  useEffect(() => {
+    const slot = slotRef.current;
+    if (!tag || !slot) {
+      return undefined;
+    }
+
+    const show = () => {
+      if (!isRendered(slot)) {
+        return;
+      }
+      setBannerDocument(buildBannerDocument(tag));
+      window.removeEventListener("resize", show);
+    };
+
+    const frame = window.requestAnimationFrame(show);
+    window.addEventListener("resize", show);
+    return () => {
+      window.cancelAnimationFrame(frame);
+      window.removeEventListener("resize", show);
+    };
+  }, [tag]);
+
   if (!tag) {
     return null;
   }
 
   const { width, height } = BANNER_SIZES[placement];
 
+  // Below sm the slot bleeds into the page card's p-6 so a 300px creative
+  // fits a 320px viewport.
   return (
     <div
+      ref={slotRef}
       data-banner-placement={placement}
       className={cn(
-        "overflow-hidden rounded-lg border border-dashed border-gray-300 bg-gray-50 p-2 sm:p-4",
+        "-mx-6 overflow-hidden border-y border-dashed border-gray-300 bg-gray-50 py-2 sm:mx-0 sm:rounded-lg sm:border sm:p-4",
         className,
       )}
     >
@@ -44,7 +79,7 @@ function BannerSlot({ placement, tag, className }: BannerSlotProps) {
       </p>
       <iframe
         title="Advertisement"
-        srcDoc={buildBannerDocument(tag)}
+        srcDoc={bannerDocument}
         sandbox={SANDBOX}
         width={width}
         height={height}
