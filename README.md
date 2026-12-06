@@ -45,6 +45,10 @@ browser may wait to run a tag until the slot nears the viewport. The
 `static/_headers` stops ad popups from redirecting the page; add the same header
 to any other path that shows a banner slot.
 
+The sandbox cannot stop an ad from looking like a Kodi download button. Before
+setting a tag, block software-download and fake-button ads in the ad network's
+settings. A new or changed tag takes effect after the next site build.
+
 ## Issues
 
 If you are having issues with the site, please submit a GitHub issue.
