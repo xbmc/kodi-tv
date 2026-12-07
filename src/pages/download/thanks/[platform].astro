@@ -125,7 +125,12 @@ const bannerTags = getBannerTags();
     <aside class="hidden space-y-5 2xl:block">
       {
         bannerTags.sidebar && (
-          <BannerSlot placement="sidebar" tag={bannerTags.sidebar} client:load />
+          <BannerSlot
+            placement="sidebar"
+            tag={bannerTags.sidebar}
+            client:load
+            className="mb-5"
+          />
         )
       }
       <div class="rounded-lg border border-kodi/15 bg-white p-5">
