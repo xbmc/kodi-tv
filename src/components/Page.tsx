@@ -40,7 +40,8 @@ export function splitSections(body: string): string[] {
 
 /** True when the page body embeds the named dynamic section. */
 export function hasSection(body: string, name: string): boolean {
-  return splitSections(body).some(s => s.trim().toLowerCase() === name);
+  const wanted = name.trim().toLowerCase();
+  return splitSections(body).some(s => s.trim().toLowerCase() === wanted);
 }
 
 interface DynamicData {

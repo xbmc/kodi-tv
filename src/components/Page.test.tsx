@@ -11,6 +11,12 @@ describe("hasSection", () => {
     );
   });
 
+  it("normalizes the requested name the same way", () => {
+    expect(hasSection("x-section-x store-cta x-section-x", " Store-CTA ")).toBe(
+      true,
+    );
+  });
+
   it("ignores other sections and prose that mentions the name", () => {
     expect(hasSection("x-section-x sponsors x-section-x", "store-cta")).toBe(false);
     expect(hasSection("See the store-cta section", "store-cta")).toBe(false);
