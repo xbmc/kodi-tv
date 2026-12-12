@@ -19,7 +19,7 @@ import {
 import { StoreCta } from "./StoreCta";
 
 function PreviewNoticeCard(props: {
-  section: "downloadlist" | "sponsors" | "merch-cta";
+  section: "downloadlist" | "sponsors" | "store-cta";
 }) {
   return (
     <Card>
