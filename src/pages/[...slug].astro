@@ -1,7 +1,7 @@
 ---
 import { getCollection } from "astro:content";
 import BaseLayout from "../layouts/BaseLayout.astro";
-import Page from "../components/Page";
+import Page, { hasSection } from "../components/Page";
 import {
   optimizeIconItems,
   optimizeSponsorItems,
@@ -34,10 +34,7 @@ const distributions = await optimizeIconItems(
 );
 
 // Only pages that embed the store CTA pay for loading and optimizing store images.
-// Match sections the way Page.tsx parses them: split on the marker, trim, lowercase.
-const storeItems = (entry.body ?? "")
-  .split("x-section-x")
-  .some(section => section.trim().toLowerCase() === "store-cta")
+const storeItems = hasSection(entry.body ?? "", "store-cta")
   ? await optimizeIconItems(
       (await getCollection("store"))
         .map(e => e.data as any)
