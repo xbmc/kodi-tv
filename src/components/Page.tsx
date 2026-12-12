@@ -19,7 +19,7 @@ import {
 import { StoreCta } from "./StoreCta";
 
 function PreviewNoticeCard(props: {
-  section: "downloadlist" | "sponsors" | "merch-cta";
+  section: "downloadlist" | "sponsors" | "store-cta";
 }) {
   return (
     <Card>
@@ -30,6 +30,19 @@ function PreviewNoticeCard(props: {
 }
 
 export type WidgetImages = Record<string, string>;
+
+const SECTION_MARKER = "x-section-x";
+
+/** Splits a page body on section markers, the way Page renders it. */
+export function splitSections(body: string): string[] {
+  return body.split(SECTION_MARKER);
+}
+
+/** True when the page body embeds the named dynamic section. */
+export function hasSection(body: string, name: string): boolean {
+  const wanted = name.trim().toLowerCase();
+  return splitSections(body).some(s => s.trim().toLowerCase() === wanted);
+}
 
 interface DynamicData {
   sponsors: Sponsor[];
@@ -100,7 +113,7 @@ export default function Page(props: {
     rawBody = rawBody.replaceAll(`/images/${name}.webp`, url);
   }
 
-  let content = rawBody.split("x-section-x");
+  let content = splitSections(rawBody);
   return (
     <DefaultLayout frontmatter={onePage.frontmatter} preview={preview}>
       {content.map((section: string, index: any) => {

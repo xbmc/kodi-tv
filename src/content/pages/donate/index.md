@@ -17,14 +17,6 @@ Donations are used solely for purchasing hardware to improve and extend the goal
 - **Liberapay:** You can [support us on Liberpay](https://liberapay.com/teamkodi), a non-profit organization providing a platform to donate money to teams, organizations and individuals.
 - **Cryptocurrency:** You can donate via [Every.org](https://www.every.org/kodi#/donate).
 
-## Other Options
-
-If you don't want to give directly to us, you can still support us in other ways.
-
-- Purchasing Kodi gear helps just as much as a donation, and you get something in return! [Check out our store for Kodi branded gear](/store). We are regularly adding new products so check back often.
-
-x-section-x store-cta x-section-x
-
 ## Donor Recognition
 
 Everyone who donates **50 USD** (or **40 EUR**) or more may be recognized as an official Kodi Foundation donor in the forums. We also have a [wall of our most recent donors](/donate/wall). Donations via Credit Card and PayPal automatically show up on our donor wall within a day. Other donations we have to do manually, so it may take longer for those to show up.

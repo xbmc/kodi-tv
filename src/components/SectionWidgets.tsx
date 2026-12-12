@@ -12,7 +12,6 @@ import {
   ShieldCheckIcon,
   DocumentTextIcon,
   GiftIcon,
-  ShoppingCartIcon,
   MegaphoneIcon,
 } from "@heroicons/react/24/outline";
 
@@ -210,15 +209,6 @@ function ContributeGallery() {
         deal of planning and coding for the following year occurs. Donations may also
         be used to purchase necessary hardware and licenses for developers, along
         with t-shirts, stickers, and other accessories for conferences.
-      </FeaturedCard>
-
-      <FeaturedCard
-        icon={<ShoppingCartIcon className="flex-shrink-0 h-6 w-6 text-gray-50" />}
-        title="Buying Kodi Merch"
-      >
-        Purchasing Kodi gear helps just as much as a donation, and you get something
-        in return! [Checkout our store](/store) for Kodi branded gear. We are
-        regularly adding new products so check back often.
       </FeaturedCard>
 
       <FeaturedCard
