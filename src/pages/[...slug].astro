@@ -34,7 +34,10 @@ const distributions = await optimizeIconItems(
 );
 
 // Only pages that embed the store CTA pay for loading and optimizing store images.
-const storeItems = (entry.body ?? "").includes("x-section-x store-cta x-section-x")
+// Match sections the way Page.tsx parses them: split on the marker, trim, lowercase.
+const storeItems = (entry.body ?? "")
+  .split("x-section-x")
+  .some(section => section.trim().toLowerCase() === "store-cta")
   ? await optimizeIconItems(
       (await getCollection("store"))
         .map(e => e.data as any)
