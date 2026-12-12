@@ -101,14 +101,6 @@ const mainMenu: MenuEntry[] = [
     ],
   },
   {
-    id: "store",
-    title: "Store",
-    buttonType: regularButton,
-    url: { url: "/store", type: "internal" },
-    dropdown: null,
-    footer: null,
-  },
-  {
     id: "help",
     title: "Help",
     url: { url: "#", type: "internal" },
