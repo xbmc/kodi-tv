@@ -5,6 +5,12 @@
 [build.environment]
   NODE_OPTIONS = "--max-old-space-size=4096"
 
+# Merch store is paused; send old /store links to donations until it returns.
+[[redirects]]
+from = "/store"
+to = "/donate"
+status = 302
+
 [[redirects]]
 from = "/contact-kodi-team"
 to = "/about/contact"
