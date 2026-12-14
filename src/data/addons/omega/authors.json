@@ -7,10 +7,10 @@
     "addons": [
       {
         "id": "plugin.video.jpcandioti.5rtv",
-        "name": "5RTV Addon",
+        "name": "RTS Televisión Santafesina",
         "slug": "plugin.video.jpcandioti.5rtv",
         "icon": "/images/addons/omega/plugin.video.jpcandioti.5rtv/icon.png",
-        "snippet": "5RTV is the Public Channel of the Province of Santa Fe, Argentina."
+        "snippet": "RTS is the Public Channel of the Province of Santa Fe, Argentina."
       }
     ],
     "totaladdons": 1
@@ -1467,6 +1467,27 @@
         "snippet": "Audiobookshelf client for Kodi"
       },
       {
+        "id": "plugin.audio.iheart",
+        "name": "iHeartRadio",
+        "slug": "plugin.audio.iheart",
+        "icon": "/images/addons/omega/plugin.audio.iheart/icon.png",
+        "snippet": "Live radio and podcasts from iHeartRadio"
+      },
+      {
+        "id": "script.module.lyricsview",
+        "name": "Lyrics View",
+        "slug": "script.module.lyricsview",
+        "icon": "/images/addons/omega/script.module.lyricsview/icon.png",
+        "snippet": "Synced, word-by-word lyrics over Kodi's player"
+      },
+      {
+        "id": "script.module.skipbuttons",
+        "name": "Skip Buttons",
+        "slug": "script.module.skipbuttons",
+        "icon": "/images/addons/omega/script.module.skipbuttons/icon.png",
+        "snippet": "Skip recap, Skip intro and Next episode buttons for video add-ons"
+      },
+      {
         "id": "script.webhook.runner",
         "name": "Webhook Runner",
         "slug": "script.webhook.runner",
@@ -1474,7 +1495,7 @@
         "snippet": "Run Home Assistant webhooks from Kodi"
       }
     ],
-    "totaladdons": 2
+    "totaladdons": 5
   },
   {
     "name": "Brent Tubbs",
@@ -1763,9 +1784,16 @@
         "slug": "plugin.onedrive",
         "icon": "/images/addons/omega/plugin.onedrive/icon.png",
         "snippet": "Microsoft OneDrive for KODI"
+      },
+      {
+        "id": "plugin.pcloud",
+        "name": "pCloud",
+        "slug": "plugin.pcloud",
+        "icon": "/images/addons/omega/plugin.pcloud/icon.png",
+        "snippet": "Play your videos, music and pictures from pCloud"
       }
     ],
-    "totaladdons": 4
+    "totaladdons": 5
   },
   {
     "name": "Cas",
@@ -2602,6 +2630,22 @@
     "totaladdons": 1
   },
   {
+    "name": "doom.com.hr",
+    "slug": "doom.com.hr",
+    "icon": "/images/authors/doom.com.hr.webp",
+    "id": "doom.com.hr",
+    "addons": [
+      {
+        "id": "plugin.video.doomcomhr",
+        "name": "Competition Doom",
+        "slug": "plugin.video.doomcomhr",
+        "icon": "/images/addons/omega/plugin.video.doomcomhr/icon.png",
+        "snippet": "Watch Doom world speed records"
+      }
+    ],
+    "totaladdons": 1
+  },
+  {
     "name": "DOSBox Team",
     "slug": "dosbox-team",
     "icon": "/images/authors/dosbox-team.webp",
@@ -2760,6 +2804,22 @@
         "slug": "script.video.nfl.gamepass",
         "icon": "/images/addons/omega/script.video.nfl.gamepass/resources/art/icon.png",
         "snippet": "NFL Game Pass"
+      }
+    ],
+    "totaladdons": 1
+  },
+  {
+    "name": "Duskmate; based on robweber/xbmcbackup",
+    "slug": "duskmate-based-on-robweberxbmcbackup",
+    "icon": "/images/authors/duskmate-based-on-robweberxbmcbackup.webp",
+    "id": "Duskmate; based on robweber/xbmcbackup",
+    "addons": [
+      {
+        "id": "script.duskmate.backup",
+        "name": "Duskmate Backup",
+        "slug": "script.duskmate.backup",
+        "icon": "/images/addons/omega/script.duskmate.backup/resources/images/icon.png",
+        "snippet": "Encrypted Kodi device transfer and full recovery through Duskmate."
       }
     ],
     "totaladdons": 1
@@ -4207,6 +4267,22 @@
         "slug": "plugin.video.pt",
         "icon": "/images/addons/omega/plugin.video.pt/resources/images/icon.png",
         "snippet": "Next Gen Peertube Addon"
+      }
+    ],
+    "totaladdons": 1
+  },
+  {
+    "name": "hearthis.at",
+    "slug": "hearthis.at",
+    "icon": "/images/authors/hearthis.at.webp",
+    "id": "hearthis.at",
+    "addons": [
+      {
+        "id": "plugin.audio.hearthisat",
+        "name": "hearthis.at",
+        "slug": "plugin.audio.hearthisat",
+        "icon": "/images/addons/omega/plugin.audio.hearthisat/resources/icon.png",
+        "snippet": "DJ mixes, live sets and new music from hearthis.at"
       }
     ],
     "totaladdons": 1
@@ -6233,10 +6309,10 @@
     "addons": [
       {
         "id": "plugin.video.rivedila7",
-        "name": "LA7-LA7Cinema",
+        "name": "LA7 Play",
         "slug": "plugin.video.rivedila7",
         "icon": "/images/addons/omega/plugin.video.rivedila7/resources/icon.png",
-        "snippet": "LA7-LA7Cinema"
+        "snippet": "LA7 Play"
       }
     ],
     "totaladdons": 1
@@ -6910,6 +6986,13 @@
     "id": "mcr222",
     "addons": [
       {
+        "id": "plugin.video.3cat",
+        "name": "3Cat",
+        "slug": "plugin.video.3cat",
+        "icon": "/images/addons/omega/plugin.video.3cat/resources/icon.png",
+        "snippet": "Entertainment, news, documentaries, etc from catalan television 3cat.cat"
+      },
+      {
         "id": "plugin.video.rtve",
         "name": "RTVE",
         "slug": "plugin.video.rtve",
@@ -6917,7 +7000,7 @@
         "snippet": "Entertainment, news, documentaries, etc from spanish television https://www.rtve.es/play/"
       }
     ],
-    "totaladdons": 1
+    "totaladdons": 2
   },
   {
     "name": "MDBList",
@@ -9239,6 +9322,22 @@
     "totaladdons": 1
   },
   {
+    "name": "radioko",
+    "slug": "radioko",
+    "icon": "/images/authors/radioko.webp",
+    "id": "radioko",
+    "addons": [
+      {
+        "id": "plugin.audio.radioko",
+        "name": "radioko",
+        "slug": "plugin.audio.radioko",
+        "icon": "/images/addons/omega/plugin.audio.radioko/resources/icon.png",
+        "snippet": "Internet radio from around the world"
+      }
+    ],
+    "totaladdons": 1
+  },
+  {
     "name": "randall",
     "slug": "randall",
     "icon": "/images/authors/randall.webp",
@@ -9491,6 +9590,22 @@
     "totaladdons": 1
   },
   {
+    "name": "RenJunJie2003",
+    "slug": "renjunjie2003",
+    "icon": "/images/authors/renjunjie2003.webp",
+    "id": "RenJunJie2003",
+    "addons": [
+      {
+        "id": "weather.china",
+        "name": "中国天气 China Weather",
+        "slug": "weather.china",
+        "icon": "/images/addons/omega/weather.china/icon.png",
+        "snippet": "China Weather: current conditions, multi-day forecast, Chinese city search and official CMA weather alerts"
+      }
+    ],
+    "totaladdons": 1
+  },
+  {
     "name": "requests",
     "slug": "requests",
     "icon": "/images/authors/requests.webp",
@@ -9518,6 +9633,22 @@
         "slug": "game.libretro.minivmac",
         "icon": "/images/addons/omega/game.libretro.minivmac/resources/icon.png",
         "snippet": "Mac II (minivmac)"
+      }
+    ],
+    "totaladdons": 1
+  },
+  {
+    "name": "Rick Nitsche",
+    "slug": "rick-nitsche",
+    "icon": "/images/authors/rick-nitsche.webp",
+    "id": "Rick Nitsche",
+    "addons": [
+      {
+        "id": "plugin.video.ebibliocat.efilm",
+        "name": "eBiblioCat eFilm",
+        "slug": "plugin.video.ebibliocat.efilm",
+        "icon": "/images/addons/omega/plugin.video.ebibliocat.efilm/resources/icon.png",
+        "snippet": "Unofficial eBiblioCat eFilm movies and series"
       }
     ],
     "totaladdons": 1
@@ -9966,11 +10097,18 @@
     "id": "Rouzax",
     "addons": [
       {
+        "id": "service.chapternotify",
+        "name": "Chapter Notify",
+        "slug": "service.chapternotify",
+        "icon": "/images/addons/omega/service.chapternotify/icon.png",
+        "snippet": "Show chapter notifications during video playback"
+      },
+      {
         "id": "service.crosswatch",
         "name": "CrossWatch for Kodi",
         "slug": "service.crosswatch",
         "icon": "/images/addons/omega/service.crosswatch/icon.png",
-        "snippet": "Everyone in the household keeps their own watch history, through your own CrossWatch."
+        "snippet": "Everyone in the household keeps their own watch history, in Kodi and on their own..."
       },
       {
         "id": "script.easytv",
@@ -9987,7 +10125,7 @@
         "snippet": "No gaps. No stale scores. Age ratings you can trust."
       }
     ],
-    "totaladdons": 3
+    "totaladdons": 4
   },
   {
     "name": "Rupert Carmichael",
@@ -10299,6 +10437,22 @@
         "slug": "visualization.matrix",
         "icon": "/images/addons/omega/visualization.matrix/resources/icon.jpg",
         "snippet": "Matrix inspired visualization for Kodi."
+      }
+    ],
+    "totaladdons": 1
+  },
+  {
+    "name": "saturn76-source",
+    "slug": "saturn76-source",
+    "icon": "/images/authors/saturn76-source.webp",
+    "id": "saturn76-source",
+    "addons": [
+      {
+        "id": "context.thumbnailfromvideo",
+        "name": "Thumbnail from video",
+        "slug": "context.thumbnailfromvideo",
+        "icon": "/images/addons/omega/context.thumbnailfromvideo/resources/icon-v3.png",
+        "snippet": "Pick any frame of a video as its thumbnail"
       }
     ],
     "totaladdons": 1
@@ -13905,10 +14059,10 @@
     "addons": [
       {
         "id": "plugin.video.rivedila7",
-        "name": "LA7-LA7Cinema",
+        "name": "LA7 Play",
         "slug": "plugin.video.rivedila7",
         "icon": "/images/addons/omega/plugin.video.rivedila7/resources/icon.png",
-        "snippet": "LA7-LA7Cinema"
+        "snippet": "LA7 Play"
       },
       {
         "id": "plugin.video.repubblicaitaliana",

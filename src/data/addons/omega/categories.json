@@ -386,6 +386,13 @@
         "snippet": "Switchback is a Kodi utility for fast switching between recently played media."
       },
       {
+        "id": "context.thumbnailfromvideo",
+        "name": "Thumbnail from video",
+        "slug": "context.thumbnailfromvideo",
+        "icon": "/images/addons/omega/context.thumbnailfromvideo/resources/icon-v3.png",
+        "snippet": "Pick any frame of a video as its thumbnail"
+      },
+      {
         "id": "script.timers",
         "name": "Timers",
         "slug": "script.timers",
@@ -435,7 +442,7 @@
         "snippet": "Automatic scrobbling to WeTrakr"
       }
     ],
-    "totaladdons": 22
+    "totaladdons": 23
   },
   {
     "name": "Controller profiles",
@@ -3419,9 +3426,16 @@
         "slug": "script.cu.lrclyrics",
         "icon": "/images/addons/omega/script.cu.lrclyrics/resources/icon.png",
         "snippet": "CU LRC Lyrics"
+      },
+      {
+        "id": "script.module.lyricsview",
+        "name": "Lyrics View",
+        "slug": "script.module.lyricsview",
+        "icon": "/images/addons/omega/script.module.lyricsview/icon.png",
+        "snippet": "Synced, word-by-word lyrics over Kodi's player"
       }
     ],
-    "totaladdons": 1
+    "totaladdons": 2
   },
   {
     "name": "Movie information providers",
@@ -3583,11 +3597,25 @@
         "snippet": "Google Drive for KODI"
       },
       {
+        "id": "plugin.audio.hearthisat",
+        "name": "hearthis.at",
+        "slug": "plugin.audio.hearthisat",
+        "icon": "/images/addons/omega/plugin.audio.hearthisat/resources/icon.png",
+        "snippet": "DJ mixes, live sets and new music from hearthis.at"
+      },
+      {
         "id": "plugin.audio.ilovemusic",
         "name": "I LOVE MUSIC",
         "slug": "plugin.audio.ilovemusic",
         "icon": "/images/addons/omega/plugin.audio.ilovemusic/resources/icon.png",
         "snippet": "This add-on lists all I LOVE MUSIC streams."
+      },
+      {
+        "id": "plugin.audio.iheart",
+        "name": "iHeartRadio",
+        "slug": "plugin.audio.iheart",
+        "icon": "/images/addons/omega/plugin.audio.iheart/icon.png",
+        "snippet": "Live radio and podcasts from iHeartRadio"
       },
       {
         "id": "plugin.audio.indigitube",
@@ -3681,6 +3709,13 @@
         "snippet": "ORF Radiothek - Radio Streaming"
       },
       {
+        "id": "plugin.pcloud",
+        "name": "pCloud",
+        "slug": "plugin.pcloud",
+        "icon": "/images/addons/omega/plugin.pcloud/icon.png",
+        "snippet": "Play your videos, music and pictures from pCloud"
+      },
+      {
         "id": "plugin.video.pcloud-video-streaming",
         "name": "PCloud Video Streaming",
         "slug": "plugin.video.pcloud-video-streaming",
@@ -3722,6 +3757,13 @@
         "icon": "/images/addons/omega/plugin.audio.radiofrance/resources/icon.png"
       },
       {
+        "id": "plugin.audio.radioko",
+        "name": "radioko",
+        "slug": "plugin.audio.radioko",
+        "icon": "/images/addons/omega/plugin.audio.radioko/resources/icon.png",
+        "snippet": "Internet radio from around the world"
+      },
+      {
         "id": "plugin.audio.radioplayerfrance",
         "name": "Radioplayer France",
         "slug": "plugin.audio.radioplayerfrance",
@@ -3741,6 +3783,13 @@
         "slug": "plugin.video.raitv",
         "icon": "/images/addons/omega/plugin.video.raitv/resources/icon.png",
         "snippet": "The broadcasts of Rai channels and its interactive services"
+      },
+      {
+        "id": "plugin.video.repubblicaitaliana",
+        "name": "RepubblicaItaliana",
+        "slug": "plugin.video.repubblicaitaliana",
+        "icon": "/images/addons/omega/plugin.video.repubblicaitaliana/resources/icon.png",
+        "snippet": "RepubblicaItaliana"
       },
       {
         "id": "plugin.audio.rne",
@@ -3890,7 +3939,7 @@
         "snippet": "Live stream of ZUN radio with the track now playing"
       }
     ],
-    "totaladdons": 60
+    "totaladdons": 65
   },
   {
     "name": "Music video information providers",
@@ -3972,6 +4021,13 @@
         "snippet": "Microsoft OneDrive for KODI"
       },
       {
+        "id": "plugin.pcloud",
+        "name": "pCloud",
+        "slug": "plugin.pcloud",
+        "icon": "/images/addons/omega/plugin.pcloud/icon.png",
+        "snippet": "Play your videos, music and pictures from pCloud"
+      },
+      {
         "id": "plugin.video.pcloud-video-streaming",
         "name": "PCloud Video Streaming",
         "slug": "plugin.video.pcloud-video-streaming",
@@ -3979,7 +4035,7 @@
         "snippet": "Provides streaming from a pcloud.com bucket"
       }
     ],
-    "totaladdons": 8
+    "totaladdons": 9
   },
   {
     "name": "Plugins",
@@ -3989,18 +4045,18 @@
     "grouping": "Other",
     "addons": [
       {
+        "id": "plugin.video.3cat",
+        "name": "3Cat",
+        "slug": "plugin.video.3cat",
+        "icon": "/images/addons/omega/plugin.video.3cat/resources/icon.png",
+        "snippet": "Entertainment, news, documentaries, etc from catalan television 3cat.cat"
+      },
+      {
         "id": "plugin.video.3satmediathek",
         "name": "3sat Mediathek",
         "slug": "plugin.video.3satmediathek",
         "icon": "/images/addons/omega/plugin.video.3satmediathek/resources/icon.png",
         "snippet": "Videos from the 3sat Mediathek."
-      },
-      {
-        "id": "plugin.video.jpcandioti.5rtv",
-        "name": "5RTV Addon",
-        "slug": "plugin.video.jpcandioti.5rtv",
-        "icon": "/images/addons/omega/plugin.video.jpcandioti.5rtv/icon.png",
-        "snippet": "5RTV is the Public Channel of the Province of Santa Fe, Argentina."
       },
       {
         "id": "plugin.video.aswim",
@@ -4262,6 +4318,13 @@
         "snippet": "Map multiple Kodi commands to one remote button. All availabe commands: https://kodi.wiki/view/List_of_built-in_functions"
       },
       {
+        "id": "plugin.video.doomcomhr",
+        "name": "Competition Doom",
+        "slug": "plugin.video.doomcomhr",
+        "icon": "/images/addons/omega/plugin.video.doomcomhr/icon.png",
+        "snippet": "Watch Doom world speed records"
+      },
+      {
         "id": "plugin.video.composite_for_plex",
         "name": "Composite",
         "slug": "plugin.video.composite_for_plex",
@@ -4399,6 +4462,13 @@
         "slug": "plugin.video.dumpert",
         "icon": "/images/addons/omega/plugin.video.dumpert/resources/icon.png",
         "snippet": "Watch funny videos from Dumpert.nl (dutch)"
+      },
+      {
+        "id": "plugin.video.ebibliocat.efilm",
+        "name": "eBiblioCat eFilm",
+        "slug": "plugin.video.ebibliocat.efilm",
+        "icon": "/images/addons/omega/plugin.video.ebibliocat.efilm/resources/icon.png",
+        "snippet": "Unofficial eBiblioCat eFilm movies and series"
       },
       {
         "id": "plugin.audio.eco99music",
@@ -4624,6 +4694,13 @@
         "snippet": "Simple HDHomeRun Interface."
       },
       {
+        "id": "plugin.audio.hearthisat",
+        "name": "hearthis.at",
+        "slug": "plugin.audio.hearthisat",
+        "icon": "/images/addons/omega/plugin.audio.hearthisat/resources/icon.png",
+        "snippet": "DJ mixes, live sets and new music from hearthis.at"
+      },
+      {
         "id": "plugin.video.ctuplinkrss",
         "name": "heise c't uplink",
         "slug": "plugin.video.ctuplinkrss",
@@ -4657,6 +4734,13 @@
         "slug": "plugin.audio.ilovemusic",
         "icon": "/images/addons/omega/plugin.audio.ilovemusic/resources/icon.png",
         "snippet": "This add-on lists all I LOVE MUSIC streams."
+      },
+      {
+        "id": "plugin.audio.iheart",
+        "name": "iHeartRadio",
+        "slug": "plugin.audio.iheart",
+        "icon": "/images/addons/omega/plugin.audio.iheart/icon.png",
+        "snippet": "Live radio and podcasts from iHeartRadio"
       },
       {
         "id": "plugin.video.imdb.trailers",
@@ -4751,10 +4835,10 @@
       },
       {
         "id": "plugin.video.rivedila7",
-        "name": "LA7-LA7Cinema",
+        "name": "LA7 Play",
         "slug": "plugin.video.rivedila7",
         "icon": "/images/addons/omega/plugin.video.rivedila7/resources/icon.png",
-        "snippet": "LA7-LA7Cinema"
+        "snippet": "LA7 Play"
       },
       {
         "id": "plugin.video.lbry",
@@ -5000,6 +5084,13 @@
         "snippet": "PBS Kids"
       },
       {
+        "id": "plugin.pcloud",
+        "name": "pCloud",
+        "slug": "plugin.pcloud",
+        "icon": "/images/addons/omega/plugin.pcloud/icon.png",
+        "snippet": "Play your videos, music and pictures from pCloud"
+      },
+      {
         "id": "plugin.video.pcloud-video-streaming",
         "name": "PCloud Video Streaming",
         "slug": "plugin.video.pcloud-video-streaming",
@@ -5102,6 +5193,13 @@
         "name": "RadioFrance — Lives and Podcasts",
         "slug": "plugin.audio.radiofrance",
         "icon": "/images/addons/omega/plugin.audio.radiofrance/resources/icon.png"
+      },
+      {
+        "id": "plugin.audio.radioko",
+        "name": "radioko",
+        "slug": "plugin.audio.radioko",
+        "icon": "/images/addons/omega/plugin.audio.radioko/resources/icon.png",
+        "snippet": "Internet radio from around the world"
       },
       {
         "id": "plugin.audio.radioplayerfrance",
@@ -5214,6 +5312,13 @@
         "slug": "plugin.video.rtsplaytv",
         "icon": "/images/addons/omega/plugin.video.rtsplaytv/resources/icon.png",
         "snippet": "RTS Play television video library"
+      },
+      {
+        "id": "plugin.video.jpcandioti.5rtv",
+        "name": "RTS Televisión Santafesina",
+        "slug": "plugin.video.jpcandioti.5rtv",
+        "icon": "/images/addons/omega/plugin.video.jpcandioti.5rtv/icon.png",
+        "snippet": "RTS is the Public Channel of the Province of Santa Fe, Argentina."
       },
       {
         "id": "plugin.video.rtve",
@@ -5696,9 +5801,16 @@
         "slug": "plugin.audio.zunradio",
         "icon": "/images/addons/omega/plugin.audio.zunradio/resources/icon.png",
         "snippet": "Live stream of ZUN radio with the track now playing"
+      },
+      {
+        "id": "weather.china",
+        "name": "中国天气 China Weather",
+        "slug": "weather.china",
+        "icon": "/images/addons/omega/weather.china/icon.png",
+        "snippet": "China Weather: current conditions, multi-day forecast, Chinese city search and official CMA weather alerts"
       }
     ],
-    "totaladdons": 245
+    "totaladdons": 253
   },
   {
     "name": "Program addons",
@@ -5819,6 +5931,13 @@
         "snippet": "Retro cable TV from your own library - flip channels, not menus."
       },
       {
+        "id": "service.chapternotify",
+        "name": "Chapter Notify",
+        "slug": "service.chapternotify",
+        "icon": "/images/addons/omega/service.chapternotify/icon.png",
+        "snippet": "Show chapter notifications during video playback"
+      },
+      {
         "id": "script.commands",
         "name": "Commands",
         "slug": "script.commands",
@@ -5858,7 +5977,7 @@
         "name": "CrossWatch for Kodi",
         "slug": "service.crosswatch",
         "icon": "/images/addons/omega/service.crosswatch/icon.png",
-        "snippet": "Everyone in the household keeps their own watch history, through your own CrossWatch."
+        "snippet": "Everyone in the household keeps their own watch history, in Kodi and on their own..."
       },
       {
         "id": "script.domoticz.scenes",
@@ -5866,6 +5985,13 @@
         "slug": "script.domoticz.scenes",
         "icon": "/images/addons/omega/script.domoticz.scenes/resources/icon.png",
         "snippet": "Control Domoticz from Kodi"
+      },
+      {
+        "id": "script.duskmate.backup",
+        "name": "Duskmate Backup",
+        "slug": "script.duskmate.backup",
+        "icon": "/images/addons/omega/script.duskmate.backup/resources/images/icon.png",
+        "snippet": "Encrypted Kodi device transfer and full recovery through Duskmate."
       },
       {
         "id": "script.easytv",
@@ -6419,9 +6545,16 @@
         "slug": "script.module.youtube.dl",
         "icon": "/images/addons/omega/script.module.youtube.dl/icon.png",
         "snippet": "Module providing access to youtube-dl video stream extraction"
+      },
+      {
+        "id": "weather.china",
+        "name": "中国天气 China Weather",
+        "slug": "weather.china",
+        "icon": "/images/addons/omega/weather.china/icon.png",
+        "snippet": "China Weather: current conditions, multi-day forecast, Chinese city search and official CMA weather alerts"
       }
     ],
-    "totaladdons": 102
+    "totaladdons": 105
   },
   {
     "name": "PVR clients",
@@ -6966,6 +7099,13 @@
         "snippet": "View Kodi logfile directly on Kodi"
       },
       {
+        "id": "script.module.lyricsview",
+        "name": "Lyrics View",
+        "slug": "script.module.lyricsview",
+        "icon": "/images/addons/omega/script.module.lyricsview/icon.png",
+        "snippet": "Synced, word-by-word lyrics over Kodi's player"
+      },
+      {
         "id": "script.module.m3u8",
         "name": "m3u8",
         "slug": "script.module.m3u8",
@@ -7280,6 +7420,13 @@
         "snippet": "Python 2 and 3 compatibility utilities"
       },
       {
+        "id": "script.module.skipbuttons",
+        "name": "Skip Buttons",
+        "slug": "script.module.skipbuttons",
+        "icon": "/images/addons/omega/script.module.skipbuttons/icon.png",
+        "snippet": "Skip recap, Skip intro and Next episode buttons for video add-ons"
+      },
+      {
         "id": "script.module.soupsieve",
         "name": "soupsieve",
         "slug": "script.module.soupsieve",
@@ -7490,7 +7637,7 @@
         "snippet": "A concrete time zone implementation to support the IANA time zone database"
       }
     ],
-    "totaladdons": 125
+    "totaladdons": 127
   },
   {
     "name": "Screensavers",
@@ -7857,6 +8004,13 @@
         "snippet": "Exposes fanart as skin properties for slideshows, etc"
       },
       {
+        "id": "plugin.audio.iheart",
+        "name": "iHeartRadio",
+        "slug": "plugin.audio.iheart",
+        "icon": "/images/addons/omega/plugin.audio.iheart/icon.png",
+        "snippet": "Live radio and podcasts from iHeartRadio"
+      },
+      {
         "id": "script.image.resource.select",
         "name": "Image Resource Select Addon",
         "slug": "script.image.resource.select",
@@ -7977,7 +8131,7 @@
         "icon": "/images/default-addon.webp"
       }
     ],
-    "totaladdons": 26
+    "totaladdons": 27
   },
   {
     "name": "Services",
@@ -8105,6 +8259,13 @@
         "snippet": "Live TV, everywhere"
       },
       {
+        "id": "service.chapternotify",
+        "name": "Chapter Notify",
+        "slug": "service.chapternotify",
+        "icon": "/images/addons/omega/service.chapternotify/icon.png",
+        "snippet": "Show chapter notifications during video playback"
+      },
+      {
         "id": "script.service.checkpreviousepisode",
         "name": "Check Previous Episode",
         "slug": "script.service.checkpreviousepisode",
@@ -8158,7 +8319,7 @@
         "name": "CrossWatch for Kodi",
         "slug": "service.crosswatch",
         "icon": "/images/addons/omega/service.crosswatch/icon.png",
-        "snippet": "Everyone in the household keeps their own watch history, through your own CrossWatch."
+        "snippet": "Everyone in the household keeps their own watch history, in Kodi and on their own..."
       },
       {
         "id": "script.cu.lrclyrics",
@@ -8187,6 +8348,13 @@
         "slug": "plugin.dropbox",
         "icon": "/images/addons/omega/plugin.dropbox/icon.png",
         "snippet": "Play your videos, music and pictures from Dropbox"
+      },
+      {
+        "id": "script.duskmate.backup",
+        "name": "Duskmate Backup",
+        "slug": "script.duskmate.backup",
+        "icon": "/images/addons/omega/script.duskmate.backup/resources/images/icon.png",
+        "snippet": "Encrypted Kodi device transfer and full recovery through Duskmate."
       },
       {
         "id": "script.easytv",
@@ -8245,6 +8413,13 @@
         "snippet": "Simple HDHomeRun Interface."
       },
       {
+        "id": "weather.ha",
+        "name": "Home Assistant Weather",
+        "slug": "weather.ha",
+        "icon": "/images/addons/omega/weather.ha/resources/icon.png",
+        "snippet": "Weather forecast from Home Assistant"
+      },
+      {
         "id": "script.service.hue",
         "name": "Hue Service",
         "slug": "script.service.hue",
@@ -8264,6 +8439,13 @@
         "slug": "script.service.hyperion-control",
         "icon": "/images/addons/omega/script.service.hyperion-control/resources/icon.png",
         "snippet": "Control Hyperion Ambilight"
+      },
+      {
+        "id": "plugin.audio.iheart",
+        "name": "iHeartRadio",
+        "slug": "plugin.audio.iheart",
+        "icon": "/images/addons/omega/plugin.audio.iheart/icon.png",
+        "snippet": "Live radio and podcasts from iHeartRadio"
       },
       {
         "id": "inputstream.ffmpegdirect",
@@ -8434,6 +8616,13 @@
         "snippet": "Tells your Loopz account when you finish an episode or a movie on Kodi"
       },
       {
+        "id": "script.module.lyricsview",
+        "name": "Lyrics View",
+        "slug": "script.module.lyricsview",
+        "icon": "/images/addons/omega/script.module.lyricsview/icon.png",
+        "snippet": "Synced, word-by-word lyrics over Kodi's player"
+      },
+      {
         "id": "service.master.lock",
         "name": "Master Lock Service",
         "slug": "service.master.lock",
@@ -8525,6 +8714,13 @@
         "snippet": "PartyMode Autostart"
       },
       {
+        "id": "plugin.pcloud",
+        "name": "pCloud",
+        "slug": "plugin.pcloud",
+        "icon": "/images/addons/omega/plugin.pcloud/icon.png",
+        "snippet": "Play your videos, music and pictures from pCloud"
+      },
+      {
         "id": "plugin.video.piped",
         "name": "Piped",
         "slug": "plugin.video.piped",
@@ -8579,6 +8775,12 @@
         "slug": "script.radioparadise",
         "icon": "/images/addons/omega/script.radioparadise/resources/icon.png",
         "snippet": "Radio Paradise music and slideshows"
+      },
+      {
+        "id": "plugin.audio.radiofrance",
+        "name": "RadioFrance — Lives and Podcasts",
+        "slug": "plugin.audio.radiofrance",
+        "icon": "/images/addons/omega/plugin.audio.radiofrance/resources/icon.png"
       },
       {
         "id": "plugin.audio.radiotunes",
@@ -8887,9 +9089,16 @@
         "slug": "plugin.audio.zunradio",
         "icon": "/images/addons/omega/plugin.audio.zunradio/resources/icon.png",
         "snippet": "Live stream of ZUN radio with the track now playing"
+      },
+      {
+        "id": "weather.china",
+        "name": "中国天气 China Weather",
+        "slug": "weather.china",
+        "icon": "/images/addons/omega/weather.china/icon.png",
+        "snippet": "China Weather: current conditions, multi-day forecast, Chinese city search and official CMA weather alerts"
       }
     ],
-    "totaladdons": 129
+    "totaladdons": 137
   },
   {
     "name": "Skins",
@@ -9192,18 +9401,18 @@
     "grouping": "Other",
     "addons": [
       {
+        "id": "plugin.video.3cat",
+        "name": "3Cat",
+        "slug": "plugin.video.3cat",
+        "icon": "/images/addons/omega/plugin.video.3cat/resources/icon.png",
+        "snippet": "Entertainment, news, documentaries, etc from catalan television 3cat.cat"
+      },
+      {
         "id": "plugin.video.3satmediathek",
         "name": "3sat Mediathek",
         "slug": "plugin.video.3satmediathek",
         "icon": "/images/addons/omega/plugin.video.3satmediathek/resources/icon.png",
         "snippet": "Videos from the 3sat Mediathek."
-      },
-      {
-        "id": "plugin.video.jpcandioti.5rtv",
-        "name": "5RTV Addon",
-        "slug": "plugin.video.jpcandioti.5rtv",
-        "icon": "/images/addons/omega/plugin.video.jpcandioti.5rtv/icon.png",
-        "snippet": "5RTV is the Public Channel of the Province of Santa Fe, Argentina."
       },
       {
         "id": "plugin.video.aswim",
@@ -9395,6 +9604,13 @@
         "snippet": "Watch trailers from www.comingsoon.it"
       },
       {
+        "id": "plugin.video.doomcomhr",
+        "name": "Competition Doom",
+        "slug": "plugin.video.doomcomhr",
+        "icon": "/images/addons/omega/plugin.video.doomcomhr/icon.png",
+        "snippet": "Watch Doom world speed records"
+      },
+      {
         "id": "plugin.video.composite_for_plex",
         "name": "Composite",
         "slug": "plugin.video.composite_for_plex",
@@ -9491,6 +9707,13 @@
         "slug": "plugin.video.dumpert",
         "icon": "/images/addons/omega/plugin.video.dumpert/resources/icon.png",
         "snippet": "Watch funny videos from Dumpert.nl (dutch)"
+      },
+      {
+        "id": "plugin.video.ebibliocat.efilm",
+        "name": "eBiblioCat eFilm",
+        "slug": "plugin.video.ebibliocat.efilm",
+        "icon": "/images/addons/omega/plugin.video.ebibliocat.efilm/resources/icon.png",
+        "snippet": "Unofficial eBiblioCat eFilm movies and series"
       },
       {
         "id": "plugin.video.eitb",
@@ -9773,10 +9996,10 @@
       },
       {
         "id": "plugin.video.rivedila7",
-        "name": "LA7-LA7Cinema",
+        "name": "LA7 Play",
         "slug": "plugin.video.rivedila7",
         "icon": "/images/addons/omega/plugin.video.rivedila7/resources/icon.png",
-        "snippet": "LA7-LA7Cinema"
+        "snippet": "LA7 Play"
       },
       {
         "id": "plugin.video.lbry",
@@ -10008,6 +10231,13 @@
         "snippet": "PBS Kids"
       },
       {
+        "id": "plugin.pcloud",
+        "name": "pCloud",
+        "slug": "plugin.pcloud",
+        "icon": "/images/addons/omega/plugin.pcloud/icon.png",
+        "snippet": "Play your videos, music and pictures from pCloud"
+      },
+      {
         "id": "plugin.video.pcloud-video-streaming",
         "name": "PCloud Video Streaming",
         "slug": "plugin.video.pcloud-video-streaming",
@@ -10174,6 +10404,13 @@
         "slug": "plugin.video.rtsplaytv",
         "icon": "/images/addons/omega/plugin.video.rtsplaytv/resources/icon.png",
         "snippet": "RTS Play television video library"
+      },
+      {
+        "id": "plugin.video.jpcandioti.5rtv",
+        "name": "RTS Televisión Santafesina",
+        "slug": "plugin.video.jpcandioti.5rtv",
+        "icon": "/images/addons/omega/plugin.video.jpcandioti.5rtv/icon.png",
+        "snippet": "RTS is the Public Channel of the Province of Santa Fe, Argentina."
       },
       {
         "id": "plugin.video.rtve",
@@ -10560,7 +10797,7 @@
         "snippet": "View ZoneMinder video surveillance system"
       }
     ],
-    "totaladdons": 196
+    "totaladdons": 200
   },
   {
     "name": "Virtual filesystems",
@@ -10748,9 +10985,16 @@
         "slug": "weather.ozweather",
         "icon": "/images/addons/omega/weather.ozweather/icon.png",
         "snippet": "Weather forecasting and radar images for Australia using Bureau of Meteorology data"
+      },
+      {
+        "id": "weather.china",
+        "name": "中国天气 China Weather",
+        "slug": "weather.china",
+        "icon": "/images/addons/omega/weather.china/icon.png",
+        "snippet": "China Weather: current conditions, multi-day forecast, Chinese city search and official CMA weather alerts"
       }
     ],
-    "totaladdons": 7
+    "totaladdons": 8
   },
   {
     "name": "Web interfaces",
