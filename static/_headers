@@ -17,3 +17,6 @@
 
 /.well-known/matrix/server
     Content-Type: application/json
+
+/download/*
+    Cross-Origin-Opener-Policy: same-origin
