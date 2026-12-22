@@ -3494,6 +3494,13 @@
         "snippet": "Stream music from Ampache XML-API"
       },
       {
+        "id": "plugin.audio.applemusic",
+        "name": "Apple Music",
+        "slug": "plugin.audio.applemusic",
+        "icon": "/images/addons/omega/plugin.audio.applemusic/resources/icon.png",
+        "snippet": "Apple Music client for Kodi (experimental test build)"
+      },
+      {
         "id": "plugin.audio.arteconcert",
         "name": "Arte Concert",
         "slug": "plugin.audio.arteconcert",
@@ -3940,7 +3947,7 @@
         "snippet": "Live stream of ZUN radio with the track now playing"
       }
     ],
-    "totaladdons": 65
+    "totaladdons": 66
   },
   {
     "name": "Music video information providers",
@@ -4064,7 +4071,7 @@
         "name": "Adult Swim",
         "slug": "plugin.video.aswim",
         "icon": "/images/addons/omega/plugin.video.aswim/resources/icon.png",
-        "snippet": "Adult Swim"
+        "snippet": "Free Adult Swim episodes and the 24/7 live streams (unofficial)"
       },
       {
         "id": "plugin.program.AML",
@@ -4093,6 +4100,20 @@
         "slug": "plugin.audio.ampache",
         "icon": "/images/addons/omega/plugin.audio.ampache/resources/icon.png",
         "snippet": "Stream music from Ampache XML-API"
+      },
+      {
+        "id": "plugin.audio.applemusic",
+        "name": "Apple Music",
+        "slug": "plugin.audio.applemusic",
+        "icon": "/images/addons/omega/plugin.audio.applemusic/resources/icon.png",
+        "snippet": "Apple Music client for Kodi (experimental test build)"
+      },
+      {
+        "id": "plugin.video.appletv",
+        "name": "Apple TV",
+        "slug": "plugin.video.appletv",
+        "icon": "/images/addons/omega/plugin.video.appletv/resources/icon.png",
+        "snippet": "Apple TV+ and iTunes client for Kodi (experimental)"
       },
       {
         "id": "plugin.video.ardaktuell",
@@ -4542,6 +4563,13 @@
         "snippet": "View extras and special features"
       },
       {
+        "id": "plugin.video.fawesome",
+        "name": "Fawesome",
+        "slug": "plugin.video.fawesome",
+        "icon": "/images/addons/omega/plugin.video.fawesome/resources/icon.png",
+        "snippet": "Free movies and TV shows from Fawesome (unofficial)"
+      },
+      {
         "id": "plugin.video.filmarkivet",
         "name": "Filmarkivet",
         "slug": "plugin.video.filmarkivet",
@@ -4610,6 +4638,13 @@
         "slug": "plugin.video.freeform",
         "icon": "/images/addons/omega/plugin.video.freeform/resources/icon.png",
         "snippet": "Freeform"
+      },
+      {
+        "id": "plugin.video.frndlytv",
+        "name": "Friendly TV",
+        "slug": "plugin.video.frndlytv",
+        "icon": "/images/addons/omega/plugin.video.frndlytv/resources/icon.png",
+        "snippet": "Friendly TV live channels, guide and on-demand for Kodi"
       },
       {
         "id": "plugin.video.funcarrun",
@@ -4738,6 +4773,13 @@
         "snippet": "This add-on lists all I LOVE MUSIC streams."
       },
       {
+        "id": "plugin.video.ifoodtv",
+        "name": "iFood.tv",
+        "slug": "plugin.video.ifoodtv",
+        "icon": "/images/addons/omega/plugin.video.ifoodtv/resources/icon.png",
+        "snippet": "Free recipe and cooking videos from iFood.tv (unofficial)"
+      },
+      {
         "id": "plugin.audio.iheart",
         "name": "iHeartRadio",
         "slug": "plugin.audio.iheart",
@@ -4799,6 +4841,13 @@
         "slug": "plugin.video.ispot.tv",
         "icon": "/images/addons/omega/plugin.video.ispot.tv/resources/images/icon.png",
         "snippet": "iSpot.tv internet's most comprehensive database of nationally airing TV Commercials."
+      },
+      {
+        "id": "plugin.video.jafc",
+        "name": "Japanese Animated Film Classics",
+        "slug": "plugin.video.jafc",
+        "icon": "/images/addons/omega/plugin.video.jafc/icon.png",
+        "snippet": "Early Japanese animation, restored by the National Film Archive of Japan"
       },
       {
         "id": "plugin.audio.jazzradio",
@@ -5135,6 +5184,13 @@
         "snippet": "Plex for Kodi"
       },
       {
+        "id": "plugin.video.plexondemand",
+        "name": "Plex On Demand",
+        "slug": "plugin.video.plexondemand",
+        "icon": "/images/addons/omega/plugin.video.plexondemand/resources/icon.png",
+        "snippet": "Plex's free, ad-supported Movies &amp; Shows and Live TV (unofficial)"
+      },
+      {
         "id": "script.plexmod",
         "name": "PM4K for Plex",
         "slug": "script.plexmod",
@@ -5146,7 +5202,7 @@
         "name": "Popcornflix",
         "slug": "plugin.video.popcornflix",
         "icon": "/images/addons/omega/plugin.video.popcornflix/resources/icon.png",
-        "snippet": "Popcornflix.com Video Addon"
+        "snippet": "Free movies and TV shows from Popcornflix (unofficial)"
       },
       {
         "id": "plugin.video.popcorntimes",
@@ -5251,6 +5307,13 @@
         "slug": "plugin.video.retrospect",
         "icon": "/images/addons/omega/plugin.video.retrospect/resources/media/icon.png",
         "snippet": "Retrospect allows you to watch re-runs/catch-ups of TV shows made available via their official broadcasters."
+      },
+      {
+        "id": "plugin.video.riahtv",
+        "name": "Riah TV",
+        "slug": "plugin.video.riahtv",
+        "icon": "/images/addons/omega/plugin.video.riahtv/resources/icon.png",
+        "snippet": "Free 24/7 comedy channel — classic pioneers and new weird shorts"
       },
       {
         "id": "plugin.video.ripe",
@@ -5359,10 +5422,10 @@
       },
       {
         "id": "plugin.video.shoutfactorytv",
-        "name": "Shout Factory TV",
+        "name": "Shout! TV",
         "slug": "plugin.video.shoutfactorytv",
         "icon": "/images/addons/omega/plugin.video.shoutfactorytv/resources/icon.png",
-        "snippet": "Shout Factory TV Video Addon"
+        "snippet": "Shout! TV (formerly Shout! Factory TV): cult films, classic TV and live channels (unofficial)"
       },
       {
         "id": "plugin.audio.shoutcast",
@@ -5453,6 +5516,13 @@
         "slug": "plugin.video.stalkervod",
         "icon": "/images/addons/omega/plugin.video.stalkervod/resources/media/icon.png",
         "snippet": "Stalker VOD Client"
+      },
+      {
+        "id": "plugin.video.starz",
+        "name": "Starz",
+        "slug": "plugin.video.starz",
+        "icon": "/images/addons/omega/plugin.video.starz/resources/icon.png",
+        "snippet": "Starz client for Kodi (experimental)"
       },
       {
         "id": "plugin.video.streamz",
@@ -5551,6 +5621,13 @@
         "slug": "plugin.video.tubed",
         "icon": "/images/addons/omega/plugin.video.tubed/resources/media/icon.png",
         "snippet": "Watch your favorite YouTube content on Kodi"
+      },
+      {
+        "id": "plugin.video.tubitv",
+        "name": "TubiTV",
+        "slug": "plugin.video.tubitv",
+        "icon": "/images/addons/omega/plugin.video.tubitv/resources/images/icon.png",
+        "snippet": "Tubi TV"
       },
       {
         "id": "plugin.video.tvo",
@@ -5812,7 +5889,7 @@
         "snippet": "China Weather: current conditions, multi-day forecast, Chinese city search and official CMA weather alerts"
       }
     ],
-    "totaladdons": 253
+    "totaladdons": 263
   },
   {
     "name": "Program addons",
@@ -6388,6 +6465,20 @@
         "snippet": "Display information from your SpeedFan log."
       },
       {
+        "id": "screensaver.splitflap",
+        "name": "Split-Flap Board",
+        "slug": "screensaver.splitflap",
+        "icon": "/images/addons/omega/screensaver.splitflap/icon.png",
+        "snippet": "A mechanical split-flap departure board"
+      },
+      {
+        "id": "script.splitflap.source.recentlyadded",
+        "name": "Split-Flap — Recently Added",
+        "slug": "script.splitflap.source.recentlyadded",
+        "icon": "/images/addons/omega/script.splitflap.source.recentlyadded/icon.png",
+        "snippet": "Latest library additions for the Split-Flap Board"
+      },
+      {
         "id": "script.sublissimo",
         "name": "Sublissimo",
         "slug": "script.sublissimo",
@@ -6556,7 +6647,7 @@
         "snippet": "China Weather: current conditions, multi-day forecast, Chinese city search and official CMA weather alerts"
       }
     ],
-    "totaladdons": 105
+    "totaladdons": 107
   },
   {
     "name": "PVR clients",
@@ -7908,6 +7999,13 @@
         "snippet": "Animated spirographs"
       },
       {
+        "id": "screensaver.splitflap",
+        "name": "Split-Flap Board",
+        "slug": "screensaver.splitflap",
+        "icon": "/images/addons/omega/screensaver.splitflap/icon.png",
+        "snippet": "A mechanical split-flap departure board"
+      },
+      {
         "id": "screensaver.stars",
         "name": "Stars",
         "slug": "screensaver.stars",
@@ -7943,7 +8041,7 @@
         "snippet": "Create a screensaver from any Kodi video source."
       }
     ],
-    "totaladdons": 42
+    "totaladdons": 43
   },
   {
     "name": "Script Libraries",
@@ -8171,6 +8269,20 @@
         "snippet": "Stream music from Ampache XML-API"
       },
       {
+        "id": "plugin.audio.applemusic",
+        "name": "Apple Music",
+        "slug": "plugin.audio.applemusic",
+        "icon": "/images/addons/omega/plugin.audio.applemusic/resources/icon.png",
+        "snippet": "Apple Music client for Kodi (experimental test build)"
+      },
+      {
+        "id": "plugin.video.appletv",
+        "name": "Apple TV",
+        "slug": "plugin.video.appletv",
+        "icon": "/images/addons/omega/plugin.video.appletv/resources/icon.png",
+        "snippet": "Apple TV+ and iTunes client for Kodi (experimental)"
+      },
+      {
         "id": "script.audiooffsetmanager",
         "name": "Audio Offset Manager",
         "slug": "script.audiooffsetmanager",
@@ -8387,6 +8499,20 @@
         "snippet": "Kodi External Video Library"
       },
       {
+        "id": "plugin.video.fawesome",
+        "name": "Fawesome",
+        "slug": "plugin.video.fawesome",
+        "icon": "/images/addons/omega/plugin.video.fawesome/resources/icon.png",
+        "snippet": "Free movies and TV shows from Fawesome (unofficial)"
+      },
+      {
+        "id": "plugin.video.frndlytv",
+        "name": "Friendly TV",
+        "slug": "plugin.video.frndlytv",
+        "icon": "/images/addons/omega/plugin.video.frndlytv/resources/icon.png",
+        "snippet": "Friendly TV live channels, guide and on-demand for Kodi"
+      },
+      {
         "id": "plugin.googledrive",
         "name": "Google Drive",
         "slug": "plugin.googledrive",
@@ -8441,6 +8567,13 @@
         "slug": "script.service.hyperion-control",
         "icon": "/images/addons/omega/script.service.hyperion-control/resources/icon.png",
         "snippet": "Control Hyperion Ambilight"
+      },
+      {
+        "id": "plugin.video.ifoodtv",
+        "name": "iFood.tv",
+        "slug": "plugin.video.ifoodtv",
+        "icon": "/images/addons/omega/plugin.video.ifoodtv/resources/icon.png",
+        "snippet": "Free recipe and cooking videos from iFood.tv (unofficial)"
       },
       {
         "id": "plugin.audio.iheart",
@@ -8744,11 +8877,25 @@
         "snippet": "Plex for Kodi"
       },
       {
+        "id": "plugin.video.plexondemand",
+        "name": "Plex On Demand",
+        "slug": "plugin.video.plexondemand",
+        "icon": "/images/addons/omega/plugin.video.plexondemand/resources/icon.png",
+        "snippet": "Plex's free, ad-supported Movies &amp; Shows and Live TV (unofficial)"
+      },
+      {
         "id": "script.plexmod",
         "name": "PM4K for Plex",
         "slug": "script.plexmod",
         "icon": "/images/addons/omega/script.plexmod/icon2.png",
         "snippet": "PlexMod for Kodi"
+      },
+      {
+        "id": "plugin.video.popcornflix",
+        "name": "Popcornflix",
+        "slug": "plugin.video.popcornflix",
+        "icon": "/images/addons/omega/plugin.video.popcornflix/resources/icon.png",
+        "snippet": "Free movies and TV shows from Popcornflix (unofficial)"
       },
       {
         "id": "service.projcontrol",
@@ -8876,6 +9023,13 @@
         "snippet": "Stalker VOD Client"
       },
       {
+        "id": "plugin.video.starz",
+        "name": "Starz",
+        "slug": "plugin.video.starz",
+        "icon": "/images/addons/omega/plugin.video.starz/resources/icon.png",
+        "snippet": "Starz client for Kodi (experimental)"
+      },
+      {
         "id": "service.stinger.notification",
         "name": "Stinger scene notification",
         "slug": "service.stinger.notification",
@@ -8958,6 +9112,13 @@
         "slug": "script.module.tubed.api",
         "icon": "/images/addons/omega/script.module.tubed.api/resources/media/icon.png",
         "snippet": "A module to access YouTube's Data API"
+      },
+      {
+        "id": "plugin.video.tubitv",
+        "name": "TubiTV",
+        "slug": "plugin.video.tubitv",
+        "icon": "/images/addons/omega/plugin.video.tubitv/resources/images/icon.png",
+        "snippet": "Tubi TV"
       },
       {
         "id": "script.tvmaze.integration",
@@ -9100,7 +9261,7 @@
         "snippet": "China Weather: current conditions, multi-day forecast, Chinese city search and official CMA weather alerts"
       }
     ],
-    "totaladdons": 137
+    "totaladdons": 146
   },
   {
     "name": "Skins",
@@ -9421,7 +9582,7 @@
         "name": "Adult Swim",
         "slug": "plugin.video.aswim",
         "icon": "/images/addons/omega/plugin.video.aswim/resources/icon.png",
-        "snippet": "Adult Swim"
+        "snippet": "Free Adult Swim episodes and the 24/7 live streams (unofficial)"
       },
       {
         "id": "script.aeon.tajo.helper",
@@ -9443,6 +9604,13 @@
         "slug": "plugin.video.ahltv",
         "icon": "/images/addons/omega/plugin.video.ahltv/icon.png",
         "snippet": "AHLTV"
+      },
+      {
+        "id": "plugin.video.appletv",
+        "name": "Apple TV",
+        "slug": "plugin.video.appletv",
+        "icon": "/images/addons/omega/plugin.video.appletv/resources/icon.png",
+        "snippet": "Apple TV+ and iTunes client for Kodi (experimental)"
       },
       {
         "id": "plugin.video.ardaktuell",
@@ -9780,6 +9948,13 @@
         "snippet": "View extras and special features"
       },
       {
+        "id": "plugin.video.fawesome",
+        "name": "Fawesome",
+        "slug": "plugin.video.fawesome",
+        "icon": "/images/addons/omega/plugin.video.fawesome/resources/icon.png",
+        "snippet": "Free movies and TV shows from Fawesome (unofficial)"
+      },
+      {
         "id": "plugin.video.filmarkivet",
         "name": "Filmarkivet",
         "slug": "plugin.video.filmarkivet",
@@ -9848,6 +10023,13 @@
         "slug": "plugin.video.freeform",
         "icon": "/images/addons/omega/plugin.video.freeform/resources/icon.png",
         "snippet": "Freeform"
+      },
+      {
+        "id": "plugin.video.frndlytv",
+        "name": "Friendly TV",
+        "slug": "plugin.video.frndlytv",
+        "icon": "/images/addons/omega/plugin.video.frndlytv/resources/icon.png",
+        "snippet": "Friendly TV live channels, guide and on-demand for Kodi"
       },
       {
         "id": "plugin.video.funcarrun",
@@ -9941,6 +10123,13 @@
         "snippet": "Watch HBO® GO EU+Nordic content in Kodi. Valid HBO® account required."
       },
       {
+        "id": "plugin.video.ifoodtv",
+        "name": "iFood.tv",
+        "slug": "plugin.video.ifoodtv",
+        "icon": "/images/addons/omega/plugin.video.ifoodtv/resources/icon.png",
+        "snippet": "Free recipe and cooking videos from iFood.tv (unofficial)"
+      },
+      {
         "id": "plugin.video.imdb.trailers",
         "name": "IMDb Trailers",
         "slug": "plugin.video.imdb.trailers",
@@ -9981,6 +10170,13 @@
         "slug": "plugin.video.ispot.tv",
         "icon": "/images/addons/omega/plugin.video.ispot.tv/resources/images/icon.png",
         "snippet": "iSpot.tv internet's most comprehensive database of nationally airing TV Commercials."
+      },
+      {
+        "id": "plugin.video.jafc",
+        "name": "Japanese Animated Film Classics",
+        "slug": "plugin.video.jafc",
+        "icon": "/images/addons/omega/plugin.video.jafc/icon.png",
+        "snippet": "Early Japanese animation, restored by the National Film Archive of Japan"
       },
       {
         "id": "plugin.jrivermc",
@@ -10282,6 +10478,13 @@
         "snippet": "Plex for Kodi"
       },
       {
+        "id": "plugin.video.plexondemand",
+        "name": "Plex On Demand",
+        "slug": "plugin.video.plexondemand",
+        "icon": "/images/addons/omega/plugin.video.plexondemand/resources/icon.png",
+        "snippet": "Plex's free, ad-supported Movies &amp; Shows and Live TV (unofficial)"
+      },
+      {
         "id": "script.plexmod",
         "name": "PM4K for Plex",
         "slug": "script.plexmod",
@@ -10293,7 +10496,7 @@
         "name": "Popcornflix",
         "slug": "plugin.video.popcornflix",
         "icon": "/images/addons/omega/plugin.video.popcornflix/resources/icon.png",
-        "snippet": "Popcornflix.com Video Addon"
+        "snippet": "Free movies and TV shows from Popcornflix (unofficial)"
       },
       {
         "id": "plugin.video.popcorntimes",
@@ -10357,6 +10560,13 @@
         "slug": "plugin.video.retrospect",
         "icon": "/images/addons/omega/plugin.video.retrospect/resources/media/icon.png",
         "snippet": "Retrospect allows you to watch re-runs/catch-ups of TV shows made available via their official broadcasters."
+      },
+      {
+        "id": "plugin.video.riahtv",
+        "name": "Riah TV",
+        "slug": "plugin.video.riahtv",
+        "icon": "/images/addons/omega/plugin.video.riahtv/resources/icon.png",
+        "snippet": "Free 24/7 comedy channel — classic pioneers and new weird shorts"
       },
       {
         "id": "plugin.video.ripe",
@@ -10451,10 +10661,10 @@
       },
       {
         "id": "plugin.video.shoutfactorytv",
-        "name": "Shout Factory TV",
+        "name": "Shout! TV",
         "slug": "plugin.video.shoutfactorytv",
         "icon": "/images/addons/omega/plugin.video.shoutfactorytv/resources/icon.png",
-        "snippet": "Shout Factory TV Video Addon"
+        "snippet": "Shout! TV (formerly Shout! Factory TV): cult films, classic TV and live channels (unofficial)"
       },
       {
         "id": "plugin.video.simplego",
@@ -10517,6 +10727,13 @@
         "slug": "plugin.video.stalkervod",
         "icon": "/images/addons/omega/plugin.video.stalkervod/resources/media/icon.png",
         "snippet": "Stalker VOD Client"
+      },
+      {
+        "id": "plugin.video.starz",
+        "name": "Starz",
+        "slug": "plugin.video.starz",
+        "icon": "/images/addons/omega/plugin.video.starz/resources/icon.png",
+        "snippet": "Starz client for Kodi (experimental)"
       },
       {
         "id": "plugin.video.streamz",
@@ -10594,6 +10811,13 @@
         "slug": "plugin.video.tubed",
         "icon": "/images/addons/omega/plugin.video.tubed/resources/media/icon.png",
         "snippet": "Watch your favorite YouTube content on Kodi"
+      },
+      {
+        "id": "plugin.video.tubitv",
+        "name": "TubiTV",
+        "slug": "plugin.video.tubitv",
+        "icon": "/images/addons/omega/plugin.video.tubitv/resources/images/icon.png",
+        "snippet": "Tubi TV"
       },
       {
         "id": "plugin.video.tvo",
@@ -10799,7 +11023,7 @@
         "snippet": "View ZoneMinder video surveillance system"
       }
     ],
-    "totaladdons": 200
+    "totaladdons": 209
   },
   {
     "name": "Virtual filesystems",

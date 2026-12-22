@@ -762,6 +762,29 @@
     "totaladdons": 1
   },
   {
+    "name": "asm0dey",
+    "slug": "asm0dey",
+    "icon": "/images/authors/asm0dey.webp",
+    "id": "asm0dey",
+    "addons": [
+      {
+        "id": "screensaver.splitflap",
+        "name": "Split-Flap Board",
+        "slug": "screensaver.splitflap",
+        "icon": "/images/addons/omega/screensaver.splitflap/icon.png",
+        "snippet": "A mechanical split-flap departure board"
+      },
+      {
+        "id": "script.splitflap.source.recentlyadded",
+        "name": "Split-Flap — Recently Added",
+        "slug": "script.splitflap.source.recentlyadded",
+        "icon": "/images/addons/omega/script.splitflap.source.recentlyadded/icon.png",
+        "snippet": "Latest library additions for the Split-Flap Board"
+      }
+    ],
+    "totaladdons": 2
+  },
+  {
     "name": "baardisk",
     "slug": "baardisk",
     "icon": "/images/authors/baardisk.webp",
@@ -1460,11 +1483,53 @@
     "id": "Breezyslasher",
     "addons": [
       {
+        "id": "plugin.video.aswim",
+        "name": "Adult Swim",
+        "slug": "plugin.video.aswim",
+        "icon": "/images/addons/omega/plugin.video.aswim/resources/icon.png",
+        "snippet": "Free Adult Swim episodes and the 24/7 live streams (unofficial)"
+      },
+      {
+        "id": "plugin.audio.applemusic",
+        "name": "Apple Music",
+        "slug": "plugin.audio.applemusic",
+        "icon": "/images/addons/omega/plugin.audio.applemusic/resources/icon.png",
+        "snippet": "Apple Music client for Kodi (experimental test build)"
+      },
+      {
+        "id": "plugin.video.appletv",
+        "name": "Apple TV",
+        "slug": "plugin.video.appletv",
+        "icon": "/images/addons/omega/plugin.video.appletv/resources/icon.png",
+        "snippet": "Apple TV+ and iTunes client for Kodi (experimental)"
+      },
+      {
         "id": "plugin.audio.audiobookshelf",
         "name": "Audiobookshelf",
         "slug": "plugin.audio.audiobookshelf",
         "icon": "/images/addons/omega/plugin.audio.audiobookshelf/resources/icon.png",
         "snippet": "Audiobookshelf client for Kodi"
+      },
+      {
+        "id": "plugin.video.fawesome",
+        "name": "Fawesome",
+        "slug": "plugin.video.fawesome",
+        "icon": "/images/addons/omega/plugin.video.fawesome/resources/icon.png",
+        "snippet": "Free movies and TV shows from Fawesome (unofficial)"
+      },
+      {
+        "id": "plugin.video.frndlytv",
+        "name": "Friendly TV",
+        "slug": "plugin.video.frndlytv",
+        "icon": "/images/addons/omega/plugin.video.frndlytv/resources/icon.png",
+        "snippet": "Friendly TV live channels, guide and on-demand for Kodi"
+      },
+      {
+        "id": "plugin.video.ifoodtv",
+        "name": "iFood.tv",
+        "slug": "plugin.video.ifoodtv",
+        "icon": "/images/addons/omega/plugin.video.ifoodtv/resources/icon.png",
+        "snippet": "Free recipe and cooking videos from iFood.tv (unofficial)"
       },
       {
         "id": "plugin.audio.iheart",
@@ -1474,11 +1539,39 @@
         "snippet": "Live radio and podcasts from iHeartRadio"
       },
       {
+        "id": "plugin.video.jafc",
+        "name": "Japanese Animated Film Classics",
+        "slug": "plugin.video.jafc",
+        "icon": "/images/addons/omega/plugin.video.jafc/icon.png",
+        "snippet": "Early Japanese animation, restored by the National Film Archive of Japan"
+      },
+      {
         "id": "script.module.lyricsview",
         "name": "Lyrics View",
         "slug": "script.module.lyricsview",
         "icon": "/images/addons/omega/script.module.lyricsview/icon.png",
         "snippet": "Synced, word-by-word lyrics over Kodi's player"
+      },
+      {
+        "id": "plugin.video.plexondemand",
+        "name": "Plex On Demand",
+        "slug": "plugin.video.plexondemand",
+        "icon": "/images/addons/omega/plugin.video.plexondemand/resources/icon.png",
+        "snippet": "Plex's free, ad-supported Movies &amp; Shows and Live TV (unofficial)"
+      },
+      {
+        "id": "plugin.video.popcornflix",
+        "name": "Popcornflix",
+        "slug": "plugin.video.popcornflix",
+        "icon": "/images/addons/omega/plugin.video.popcornflix/resources/icon.png",
+        "snippet": "Free movies and TV shows from Popcornflix (unofficial)"
+      },
+      {
+        "id": "plugin.video.shoutfactorytv",
+        "name": "Shout! TV",
+        "slug": "plugin.video.shoutfactorytv",
+        "icon": "/images/addons/omega/plugin.video.shoutfactorytv/resources/icon.png",
+        "snippet": "Shout! TV (formerly Shout! Factory TV): cult films, classic TV and live channels (unofficial)"
       },
       {
         "id": "script.module.skipbuttons",
@@ -1488,6 +1581,20 @@
         "snippet": "Skip recap, Skip intro and Next episode buttons for video add-ons"
       },
       {
+        "id": "plugin.video.starz",
+        "name": "Starz",
+        "slug": "plugin.video.starz",
+        "icon": "/images/addons/omega/plugin.video.starz/resources/icon.png",
+        "snippet": "Starz client for Kodi (experimental)"
+      },
+      {
+        "id": "plugin.video.tubitv",
+        "name": "TubiTV",
+        "slug": "plugin.video.tubitv",
+        "icon": "/images/addons/omega/plugin.video.tubitv/resources/images/icon.png",
+        "snippet": "Tubi TV"
+      },
+      {
         "id": "script.webhook.runner",
         "name": "Webhook Runner",
         "slug": "script.webhook.runner",
@@ -1495,7 +1602,7 @@
         "snippet": "Run Home Assistant webhooks from Kodi"
       }
     ],
-    "totaladdons": 5
+    "totaladdons": 17
   },
   {
     "name": "Brent Tubbs",
@@ -6388,6 +6495,13 @@
         "snippet": "Generate Smartplaylists from third-party lists."
       },
       {
+        "id": "plugin.video.tubitv",
+        "name": "TubiTV",
+        "slug": "plugin.video.tubitv",
+        "icon": "/images/addons/omega/plugin.video.tubitv/resources/images/icon.png",
+        "snippet": "Tubi TV"
+      },
+      {
         "id": "screensaver.unsplash",
         "name": "Unsplash Photo Screensaver",
         "slug": "screensaver.unsplash",
@@ -6402,7 +6516,7 @@
         "snippet": "Create a screensaver from any Kodi video source."
       }
     ],
-    "totaladdons": 11
+    "totaladdons": 12
   },
   {
     "name": "lusum",
@@ -9623,6 +9737,22 @@
     "totaladdons": 1
   },
   {
+    "name": "Riah Studio LLC",
+    "slug": "riah-studio-llc",
+    "icon": "/images/authors/riah-studio-llc.webp",
+    "id": "Riah Studio LLC",
+    "addons": [
+      {
+        "id": "plugin.video.riahtv",
+        "name": "Riah TV",
+        "slug": "plugin.video.riahtv",
+        "icon": "/images/addons/omega/plugin.video.riahtv/resources/icon.png",
+        "snippet": "Free 24/7 comedy channel — classic pioneers and new weird shorts"
+      }
+    ],
+    "totaladdons": 1
+  },
+  {
     "name": "Richard F. Bannister",
     "slug": "richard-f.-bannister",
     "icon": "/images/authors/richard-f.-bannister.webp",
@@ -11643,13 +11773,6 @@
     "id": "t1m",
     "addons": [
       {
-        "id": "plugin.video.aswim",
-        "name": "Adult Swim",
-        "slug": "plugin.video.aswim",
-        "icon": "/images/addons/omega/plugin.video.aswim/resources/icon.png",
-        "snippet": "Adult Swim"
-      },
-      {
         "id": "plugin.video.buzzr",
         "name": "BUZZR Live",
         "slug": "plugin.video.buzzr",
@@ -11776,20 +11899,6 @@
         "snippet": "PBS Kids"
       },
       {
-        "id": "plugin.video.popcornflix",
-        "name": "Popcornflix",
-        "slug": "plugin.video.popcornflix",
-        "icon": "/images/addons/omega/plugin.video.popcornflix/resources/icon.png",
-        "snippet": "Popcornflix.com Video Addon"
-      },
-      {
-        "id": "plugin.video.shoutfactorytv",
-        "name": "Shout Factory TV",
-        "slug": "plugin.video.shoutfactorytv",
-        "icon": "/images/addons/omega/plugin.video.shoutfactorytv/resources/icon.png",
-        "snippet": "Shout Factory TV Video Addon"
-      },
-      {
         "id": "script.module.t1mlib",
         "name": "t1m Library Routines",
         "slug": "script.module.t1mlib",
@@ -11846,7 +11955,7 @@
         "snippet": "WRAL Local Weather and News"
       }
     ],
-    "totaladdons": 29
+    "totaladdons": 26
   },
   {
     "name": "takoi",
