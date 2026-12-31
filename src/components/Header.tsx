@@ -54,7 +54,7 @@ function getMainMenu(locale: Locale): MenuEntry[] {
           url: { url: path("/addons"), type: "internal" },
           icon: InformationCircleIcon,
           description:
-            "Find out how add-ons expand and enhance the Kodi experience.",
+            locale === "sv" ? "Upptäck hur tillägg utökar och förbättrar Kodi." : "Find out how add-ons expand and enhance the Kodi experience.",
         },
         {
           id: "addons-omega",
@@ -62,7 +62,7 @@ function getMainMenu(locale: Locale): MenuEntry[] {
           url: { url: path("/addons/omega"), type: "internal" },
           icon: CloudArrowDownIcon,
           description:
-            "Add-ons for Kodi 21, the latest and greatest version of Kodi.",
+            locale === "sv" ? "Tillägg för Kodi 21." : "Add-ons for Kodi 21, the latest and greatest version of Kodi.",
         },
       ],
     },
@@ -117,17 +117,9 @@ function getMainMenu(locale: Locale): MenuEntry[] {
           url: { url: path("/about/contact"), type: "internal" },
           icon: InboxArrowDownIcon,
           description:
-            "Contact the Kodi team about support, corporate enquiries, or sponsorships.",
+            locale === "sv" ? "Kontakta Kodi-teamet om support, företagsfrågor eller sponsring." : "Contact the Kodi team about support, corporate enquiries, or sponsorships.",
         },
       ],
-    },
-    {
-      id: "store",
-      title: t.store,
-      buttonType: regularButton,
-      url: { url: path("/store"), type: "internal" },
-      dropdown: null,
-      footer: null,
     },
     {
       id: "help",
@@ -168,7 +160,7 @@ function getMainMenu(locale: Locale): MenuEntry[] {
           url: { url: "https://dev-kit.kodi.tv", type: "external" },
           icon: CodeBracketIcon,
           description:
-            "Documentation, including information for skin development and interfaces for Python and C++ .",
+            locale === "sv" ? "Dokumentation om skalutveckling och gränssnitt för Python och C++." : "Documentation, including information for skin development and interfaces for Python and C++.",
         },
         {
           id: "help-forum",
@@ -186,7 +178,7 @@ function getMainMenu(locale: Locale): MenuEntry[] {
           url: { url: "https://web.libera.chat/#kodi", type: "external" },
           icon: ChatBubbleLeftEllipsisIcon,
           description:
-            "Join us on Libera.Chat or use this menu link to join the channel via the web.",
+            locale === "sv" ? "Anslut via Libera.Chat eller öppna kanalen i webbläsaren." : "Join us on Libera.Chat or use this menu link to join the channel via the web.",
         },
         {
           id: "help-matrix",

@@ -7,10 +7,10 @@
     "addons": [
       {
         "id": "plugin.video.jpcandioti.5rtv",
-        "name": "5RTV Addon",
+        "name": "RTS Televisión Santafesina",
         "slug": "plugin.video.jpcandioti.5rtv",
         "icon": "/images/addons/omega/plugin.video.jpcandioti.5rtv/icon.png",
-        "snippet": "5RTV is the Public Channel of the Province of Santa Fe, Argentina."
+        "snippet": "RTS is the Public Channel of the Province of Santa Fe, Argentina."
       }
     ],
     "totaladdons": 1
@@ -762,6 +762,29 @@
     "totaladdons": 1
   },
   {
+    "name": "asm0dey",
+    "slug": "asm0dey",
+    "icon": "/images/authors/asm0dey.webp",
+    "id": "asm0dey",
+    "addons": [
+      {
+        "id": "screensaver.splitflap",
+        "name": "Split-Flap Board",
+        "slug": "screensaver.splitflap",
+        "icon": "/images/addons/omega/screensaver.splitflap/icon.png",
+        "snippet": "A mechanical split-flap departure board"
+      },
+      {
+        "id": "script.splitflap.source.recentlyadded",
+        "name": "Split-Flap — Recently Added",
+        "slug": "script.splitflap.source.recentlyadded",
+        "icon": "/images/addons/omega/script.splitflap.source.recentlyadded/icon.png",
+        "snippet": "Latest library additions for the Split-Flap Board"
+      }
+    ],
+    "totaladdons": 2
+  },
+  {
     "name": "baardisk",
     "slug": "baardisk",
     "icon": "/images/authors/baardisk.webp",
@@ -1275,10 +1298,10 @@
       },
       {
         "id": "script.service.checkpreviousepisode",
-        "name": "Kodi Check Previous Episode",
+        "name": "Check Previous Episode",
         "slug": "script.service.checkpreviousepisode",
         "icon": "/images/addons/omega/script.service.checkpreviousepisode/icon.png",
-        "snippet": "Kodi Check Previous Episode"
+        "snippet": "Check Previous Episode"
       },
       {
         "id": "script.service.playbackresumer",
@@ -1460,11 +1483,116 @@
     "id": "Breezyslasher",
     "addons": [
       {
+        "id": "plugin.video.aswim",
+        "name": "Adult Swim",
+        "slug": "plugin.video.aswim",
+        "icon": "/images/addons/omega/plugin.video.aswim/resources/icon.png",
+        "snippet": "Free Adult Swim episodes and the 24/7 live streams (unofficial)"
+      },
+      {
+        "id": "plugin.audio.applemusic",
+        "name": "Apple Music",
+        "slug": "plugin.audio.applemusic",
+        "icon": "/images/addons/omega/plugin.audio.applemusic/resources/icon.png",
+        "snippet": "Apple Music client for Kodi (experimental test build)"
+      },
+      {
+        "id": "plugin.video.appletv",
+        "name": "Apple TV",
+        "slug": "plugin.video.appletv",
+        "icon": "/images/addons/omega/plugin.video.appletv/resources/icon.png",
+        "snippet": "Apple TV+ and iTunes client for Kodi (experimental)"
+      },
+      {
         "id": "plugin.audio.audiobookshelf",
         "name": "Audiobookshelf",
         "slug": "plugin.audio.audiobookshelf",
         "icon": "/images/addons/omega/plugin.audio.audiobookshelf/resources/icon.png",
         "snippet": "Audiobookshelf client for Kodi"
+      },
+      {
+        "id": "plugin.video.fawesome",
+        "name": "Fawesome",
+        "slug": "plugin.video.fawesome",
+        "icon": "/images/addons/omega/plugin.video.fawesome/resources/icon.png",
+        "snippet": "Free movies and TV shows from Fawesome (unofficial)"
+      },
+      {
+        "id": "plugin.video.frndlytv",
+        "name": "Friendly TV",
+        "slug": "plugin.video.frndlytv",
+        "icon": "/images/addons/omega/plugin.video.frndlytv/resources/icon.png",
+        "snippet": "Friendly TV live channels, guide and on-demand for Kodi"
+      },
+      {
+        "id": "plugin.video.ifoodtv",
+        "name": "iFood.tv",
+        "slug": "plugin.video.ifoodtv",
+        "icon": "/images/addons/omega/plugin.video.ifoodtv/resources/icon.png",
+        "snippet": "Free recipe and cooking videos from iFood.tv (unofficial)"
+      },
+      {
+        "id": "plugin.audio.iheart",
+        "name": "iHeartRadio",
+        "slug": "plugin.audio.iheart",
+        "icon": "/images/addons/omega/plugin.audio.iheart/icon.png",
+        "snippet": "Live radio and podcasts from iHeartRadio"
+      },
+      {
+        "id": "plugin.video.jafc",
+        "name": "Japanese Animated Film Classics",
+        "slug": "plugin.video.jafc",
+        "icon": "/images/addons/omega/plugin.video.jafc/icon.png",
+        "snippet": "Early Japanese animation, restored by the National Film Archive of Japan"
+      },
+      {
+        "id": "script.module.lyricsview",
+        "name": "Lyrics View",
+        "slug": "script.module.lyricsview",
+        "icon": "/images/addons/omega/script.module.lyricsview/icon.png",
+        "snippet": "Synced, word-by-word lyrics over Kodi's player"
+      },
+      {
+        "id": "plugin.video.plexondemand",
+        "name": "Plex On Demand",
+        "slug": "plugin.video.plexondemand",
+        "icon": "/images/addons/omega/plugin.video.plexondemand/resources/icon.png",
+        "snippet": "Plex's free, ad-supported Movies &amp; Shows and Live TV (unofficial)"
+      },
+      {
+        "id": "plugin.video.popcornflix",
+        "name": "Popcornflix",
+        "slug": "plugin.video.popcornflix",
+        "icon": "/images/addons/omega/plugin.video.popcornflix/resources/icon.png",
+        "snippet": "Free movies and TV shows from Popcornflix (unofficial)"
+      },
+      {
+        "id": "plugin.video.shoutfactorytv",
+        "name": "Shout! TV",
+        "slug": "plugin.video.shoutfactorytv",
+        "icon": "/images/addons/omega/plugin.video.shoutfactorytv/resources/icon.png",
+        "snippet": "Shout! TV (formerly Shout! Factory TV): cult films, classic TV and live channels (unofficial)"
+      },
+      {
+        "id": "script.module.skipbuttons",
+        "name": "Skip Buttons",
+        "slug": "script.module.skipbuttons",
+        "icon": "/images/addons/omega/script.module.skipbuttons/icon.png",
+        "snippet": "Skip recap, Skip intro and Next episode buttons for video add-ons"
+      },
+      {
+        "id": "plugin.video.starz",
+        "name": "Starz",
+        "slug": "plugin.video.starz",
+        "icon": "/images/addons/omega/plugin.video.starz/resources/icon.png",
+        "snippet": "Starz client for Kodi (experimental)"
+      },
+      {
+        "id": "plugin.video.tubitv",
+        "name": "TubiTV",
+        "slug": "plugin.video.tubitv",
+        "icon": "/images/addons/omega/plugin.video.tubitv/resources/images/icon.png",
+        "snippet": "Tubi TV"
       },
       {
         "id": "script.webhook.runner",
@@ -1474,7 +1602,7 @@
         "snippet": "Run Home Assistant webhooks from Kodi"
       }
     ],
-    "totaladdons": 2
+    "totaladdons": 17
   },
   {
     "name": "Brent Tubbs",
@@ -1605,6 +1733,22 @@
     "totaladdons": 2
   },
   {
+    "name": "Bumpaneer",
+    "slug": "bumpaneer",
+    "icon": "/images/authors/bumpaneer.webp",
+    "id": "Bumpaneer",
+    "addons": [
+      {
+        "id": "skin.unity",
+        "name": "Unity",
+        "slug": "skin.unity",
+        "icon": "/images/addons/omega/skin.unity/resources/icon.png",
+        "snippet": "A material skin for Kodi by Eddage"
+      }
+    ],
+    "totaladdons": 1
+  },
+  {
     "name": "byuu",
     "slug": "byuu",
     "icon": "/images/authors/byuu.webp",
@@ -1728,6 +1872,13 @@
         "snippet": "Cloud Drive Common Module"
       },
       {
+        "id": "plugin.dropbox",
+        "name": "Dropbox",
+        "slug": "plugin.dropbox",
+        "icon": "/images/addons/omega/plugin.dropbox/icon.png",
+        "snippet": "Play your videos, music and pictures from Dropbox"
+      },
+      {
         "id": "plugin.googledrive",
         "name": "Google Drive",
         "slug": "plugin.googledrive",
@@ -1740,9 +1891,16 @@
         "slug": "plugin.onedrive",
         "icon": "/images/addons/omega/plugin.onedrive/icon.png",
         "snippet": "Microsoft OneDrive for KODI"
+      },
+      {
+        "id": "plugin.pcloud",
+        "name": "pCloud",
+        "slug": "plugin.pcloud",
+        "icon": "/images/addons/omega/plugin.pcloud/icon.png",
+        "snippet": "Play your videos, music and pictures from pCloud"
       }
     ],
-    "totaladdons": 3
+    "totaladdons": 5
   },
   {
     "name": "Cas",
@@ -2303,22 +2461,6 @@
     "totaladdons": 1
   },
   {
-    "name": "David Davó",
-    "slug": "david-davo",
-    "icon": "/images/authors/david-davo.webp",
-    "id": "David Davó",
-    "addons": [
-      {
-        "id": "script.simkl",
-        "name": "Simkl TV Tracker",
-        "slug": "script.simkl",
-        "icon": "/images/addons/omega/script.simkl/resources/icon.png",
-        "snippet": "Simkl Scrobbler with AI file detection system"
-      }
-    ],
-    "totaladdons": 1
-  },
-  {
     "name": "David Raingeard",
     "slug": "david-raingeard",
     "icon": "/images/authors/david-raingeard.webp",
@@ -2369,6 +2511,22 @@
         "slug": "script.reset_watchedstate",
         "icon": "/images/addons/omega/script.reset_watchedstate/resources/icon.png",
         "snippet": "Resets the watched-state and the lastplayed-date"
+      }
+    ],
+    "totaladdons": 1
+  },
+  {
+    "name": "ddadam",
+    "slug": "ddadam",
+    "icon": "/images/authors/ddadam.webp",
+    "id": "ddadam",
+    "addons": [
+      {
+        "id": "skin.unity",
+        "name": "Unity",
+        "slug": "skin.unity",
+        "icon": "/images/addons/omega/skin.unity/resources/icon.png",
+        "snippet": "A material skin for Kodi by Eddage"
       }
     ],
     "totaladdons": 1
@@ -2523,6 +2681,13 @@
     "id": "Dimitri Kroon",
     "addons": [
       {
+        "id": "plugin.audio.bbcsounds",
+        "name": "BBC Sounds",
+        "slug": "plugin.audio.bbcsounds",
+        "icon": "/images/addons/omega/plugin.audio.bbcsounds/resources/icon.png",
+        "snippet": "Music, Radio and Podcasts from the BBC Sounds website"
+      },
+      {
         "id": "plugin.video.cinetree",
         "name": "Cinetree",
         "slug": "plugin.video.cinetree",
@@ -2537,7 +2702,7 @@
         "snippet": "Live TV and video on-demand from ITVX (UK only, ITVX account required)"
       }
     ],
-    "totaladdons": 2
+    "totaladdons": 3
   },
   {
     "name": "divingmule",
@@ -2567,6 +2732,22 @@
         "slug": "script.xbmc.unpausejumpback",
         "icon": "/images/addons/omega/script.xbmc.unpausejumpback/icon.png",
         "snippet": "Kodi automatic jump back on un-pausing of videos"
+      }
+    ],
+    "totaladdons": 1
+  },
+  {
+    "name": "doom.com.hr",
+    "slug": "doom.com.hr",
+    "icon": "/images/authors/doom.com.hr.webp",
+    "id": "doom.com.hr",
+    "addons": [
+      {
+        "id": "plugin.video.doomcomhr",
+        "name": "Competition Doom",
+        "slug": "plugin.video.doomcomhr",
+        "icon": "/images/addons/omega/plugin.video.doomcomhr/icon.png",
+        "snippet": "Watch Doom world speed records"
       }
     ],
     "totaladdons": 1
@@ -2735,6 +2916,22 @@
     "totaladdons": 1
   },
   {
+    "name": "Duskmate; based on robweber/xbmcbackup",
+    "slug": "duskmate-based-on-robweberxbmcbackup",
+    "icon": "/images/authors/duskmate-based-on-robweberxbmcbackup.webp",
+    "id": "Duskmate; based on robweber/xbmcbackup",
+    "addons": [
+      {
+        "id": "script.duskmate.backup",
+        "name": "Duskmate Backup",
+        "slug": "script.duskmate.backup",
+        "icon": "/images/addons/omega/script.duskmate.backup/resources/images/icon.png",
+        "snippet": "Encrypted Kodi device transfer and full recovery through Duskmate."
+      }
+    ],
+    "totaladdons": 1
+  },
+  {
     "name": "DVBLogic",
     "slug": "dvblogic",
     "icon": "/images/authors/dvblogic.webp",
@@ -2808,6 +3005,22 @@
         "slug": "script.module.future",
         "icon": "/images/addons/omega/script.module.future/resources/icon.png",
         "snippet": "Clean single-source support for Python 3 and 2"
+      }
+    ],
+    "totaladdons": 1
+  },
+  {
+    "name": "Eddage",
+    "slug": "eddage",
+    "icon": "/images/authors/eddage.webp",
+    "id": "Eddage",
+    "addons": [
+      {
+        "id": "skin.unity",
+        "name": "Unity",
+        "slug": "skin.unity",
+        "icon": "/images/addons/omega/skin.unity/resources/icon.png",
+        "snippet": "A material skin for Kodi by Eddage"
       }
     ],
     "totaladdons": 1
@@ -2994,13 +3207,6 @@
         "snippet": "Daily portuguese newspapper covers in Kodi"
       },
       {
-        "id": "screensaver.kaster",
-        "name": "Kaster",
-        "slug": "screensaver.kaster",
-        "icon": "/images/addons/omega/screensaver.kaster/resources/images/icon.png",
-        "snippet": "A chromecast-like screensaver for Kodi"
-      },
-      {
         "id": "plugin.video.nasa",
         "name": "Nasa",
         "slug": "plugin.video.nasa",
@@ -3043,7 +3249,7 @@
         "snippet": "xbmcswift2 is a small framework to ease development of KODI addons."
       }
     ],
-    "totaladdons": 9
+    "totaladdons": 8
   },
   {
     "name": "eracknaphobia",
@@ -3811,6 +4017,22 @@
     "totaladdons": 1
   },
   {
+    "name": "GonadiusPrime",
+    "slug": "gonadiusprime",
+    "icon": "/images/authors/gonadiusprime.webp",
+    "id": "GonadiusPrime",
+    "addons": [
+      {
+        "id": "plugin.video.funhausarchive",
+        "name": "Funhaus Archive",
+        "slug": "plugin.video.funhausarchive",
+        "icon": "/images/addons/omega/plugin.video.funhausarchive/icon.png",
+        "snippet": "Funhaus Archive Video Add-on for Kodi"
+      }
+    ],
+    "totaladdons": 1
+  },
+  {
     "name": "gonetz",
     "slug": "gonetz",
     "icon": "/images/authors/gonetz.webp",
@@ -4063,6 +4285,22 @@
     "totaladdons": 3
   },
   {
+    "name": "guss77",
+    "slug": "guss77",
+    "icon": "/images/authors/guss77.webp",
+    "id": "guss77",
+    "addons": [
+      {
+        "id": "screensaver.kaster",
+        "name": "Kaster",
+        "slug": "screensaver.kaster",
+        "icon": "/images/addons/omega/screensaver.kaster/resources/images/icon.png",
+        "snippet": "A chromecast-like screensaver for Kodi"
+      }
+    ],
+    "totaladdons": 1
+  },
+  {
     "name": "Gustavo Niemeyer",
     "slug": "gustavo-niemeyer",
     "icon": "/images/authors/gustavo-niemeyer.webp",
@@ -4141,6 +4379,22 @@
     "totaladdons": 1
   },
   {
+    "name": "hearthis.at",
+    "slug": "hearthis.at",
+    "icon": "/images/authors/hearthis.at.webp",
+    "id": "hearthis.at",
+    "addons": [
+      {
+        "id": "plugin.audio.hearthisat",
+        "name": "hearthis.at",
+        "slug": "plugin.audio.hearthisat",
+        "icon": "/images/addons/omega/plugin.audio.hearthisat/resources/icon.png",
+        "snippet": "DJ mixes, live sets and new music from hearthis.at"
+      }
+    ],
+    "totaladdons": 1
+  },
+  {
     "name": "Heckie",
     "slug": "heckie",
     "icon": "/images/authors/heckie.webp",
@@ -4164,7 +4418,8 @@
         "id": "plugin.audio.deutschlandfunk",
         "name": "Deutschlandfunk",
         "slug": "plugin.audio.deutschlandfunk",
-        "icon": "/images/addons/omega/plugin.audio.deutschlandfunk/resources/assets/icon.png"
+        "icon": "/images/addons/omega/plugin.audio.deutschlandfunk/resources/assets/icon.png",
+        "snippet": "Deutschlandfunk stations and podcasts in Kodi"
       },
       {
         "id": "plugin.audio.podcasts",
@@ -4761,6 +5016,29 @@
     "totaladdons": 1
   },
   {
+    "name": "jairamrb.com",
+    "slug": "jairamrb.com",
+    "icon": "/images/authors/jairamrb.com.webp",
+    "id": "jairamrb.com",
+    "addons": [
+      {
+        "id": "script.program.ketepares",
+        "name": "Ketepares",
+        "slug": "script.program.ketepares",
+        "icon": "/images/addons/omega/script.program.ketepares/resources/icon.png",
+        "snippet": "Shut down Kodi or your device on a schedule"
+      },
+      {
+        "id": "script.program.quicksync",
+        "name": "QuickSync",
+        "slug": "script.program.quicksync",
+        "icon": "/images/addons/omega/script.program.quicksync/resources/icon.png",
+        "snippet": "Scan your libraries for new content"
+      }
+    ],
+    "totaladdons": 2
+  },
+  {
     "name": "jakz",
     "slug": "jakz",
     "icon": "/images/authors/jakz.webp",
@@ -5214,6 +5492,22 @@
     "totaladdons": 1
   },
   {
+    "name": "Johnnydement",
+    "slug": "johnnydement",
+    "icon": "/images/authors/johnnydement.webp",
+    "id": "Johnnydement",
+    "addons": [
+      {
+        "id": "skin.reboxed",
+        "name": "ReBOXed",
+        "slug": "skin.reboxed",
+        "icon": "/images/addons/omega/skin.reboxed/resources/icon.png",
+        "snippet": "ReBOXed - BOX, renewed for today's Kodi."
+      }
+    ],
+    "totaladdons": 1
+  },
+  {
     "name": "JohnnyDude",
     "slug": "johnnydude",
     "icon": "/images/authors/johnnydude.webp",
@@ -5340,6 +5634,22 @@
         "slug": "plugin.video.tv3.cat",
         "icon": "/images/addons/omega/plugin.video.tv3.cat/resources/icon.png",
         "snippet": "Entertainment, news, documentaries, etc from catalan television www.tv3.cat"
+      }
+    ],
+    "totaladdons": 1
+  },
+  {
+    "name": "JRiver",
+    "slug": "jriver",
+    "icon": "/images/authors/jriver.webp",
+    "id": "JRiver",
+    "addons": [
+      {
+        "id": "plugin.jrivermc",
+        "name": "JRiver MC",
+        "slug": "plugin.jrivermc",
+        "icon": "/images/addons/omega/plugin.jrivermc/resources/images/icon.png",
+        "snippet": "JRiver Media Center Plugin"
       }
     ],
     "totaladdons": 1
@@ -5533,6 +5843,29 @@
       }
     ],
     "totaladdons": 1
+  },
+  {
+    "name": "KarmaMole",
+    "slug": "karmamole",
+    "icon": "/images/authors/karmamole.webp",
+    "id": "KarmaMole",
+    "addons": [
+      {
+        "id": "script.karmamole.helper",
+        "name": "KarmaMole Skin Helper",
+        "slug": "script.karmamole.helper",
+        "icon": "/images/addons/omega/script.karmamole.helper/icon.png",
+        "snippet": "Optional helper for KarmaMole's Kodi skins: art colours, soft art, album spines, queue reordering and..."
+      },
+      {
+        "id": "service.vizpalette",
+        "name": "Visualizer Palette",
+        "slug": "service.vizpalette",
+        "icon": "/images/addons/omega/service.vizpalette/icon.png",
+        "snippet": "Album-art colours for skins and Shadertoy visualisations."
+      }
+    ],
+    "totaladdons": 2
   },
   {
     "name": "Kevin Shanahan (Tyrann)",
@@ -5942,6 +6275,22 @@
     "totaladdons": 1
   },
   {
+    "name": "lijin",
+    "slug": "lijin",
+    "icon": "/images/authors/lijin.webp",
+    "id": "lijin",
+    "addons": [
+      {
+        "id": "service.subtitles.thunder",
+        "name": "Thunder",
+        "slug": "service.subtitles.thunder",
+        "icon": "/images/addons/omega/service.subtitles.thunder/icon.png",
+        "snippet": "Download subtitles from Thunder"
+      }
+    ],
+    "totaladdons": 1
+  },
+  {
     "name": "Lincoln Loop",
     "slug": "lincoln-loop",
     "icon": "/images/authors/lincoln-loop.webp",
@@ -5990,6 +6339,22 @@
     "totaladdons": 1
   },
   {
+    "name": "lmipsum",
+    "slug": "lmipsum",
+    "icon": "/images/authors/lmipsum.webp",
+    "id": "lmipsum",
+    "addons": [
+      {
+        "id": "plugin.video.simplego",
+        "name": "Simple GO",
+        "slug": "plugin.video.simplego",
+        "icon": "/images/addons/omega/plugin.video.simplego/resources/icon.png",
+        "snippet": "Magyar Telekom TV GO live TV in Kodi, with your own subscription"
+      }
+    ],
+    "totaladdons": 1
+  },
+  {
     "name": "lookslikematrix.de",
     "slug": "lookslikematrix.de",
     "icon": "/images/authors/lookslikematrix.de.webp",
@@ -6001,6 +6366,22 @@
         "slug": "plugin.audio.radiobrowser",
         "icon": "/images/addons/omega/plugin.audio.radiobrowser/resources/icon.png",
         "snippet": "Radio-Browser"
+      }
+    ],
+    "totaladdons": 1
+  },
+  {
+    "name": "Loopz",
+    "slug": "loopz",
+    "icon": "/images/authors/loopz.webp",
+    "id": "Loopz",
+    "addons": [
+      {
+        "id": "service.loopz",
+        "name": "Loopz",
+        "slug": "service.loopz",
+        "icon": "/images/addons/omega/service.loopz/icon.png",
+        "snippet": "Tells your Loopz account when you finish an episode or a movie on Kodi"
       }
     ],
     "totaladdons": 1
@@ -6029,10 +6410,10 @@
     "addons": [
       {
         "id": "script.service.checkpreviousepisode",
-        "name": "Kodi Check Previous Episode",
+        "name": "Check Previous Episode",
         "slug": "script.service.checkpreviousepisode",
         "icon": "/images/addons/omega/script.service.checkpreviousepisode/icon.png",
-        "snippet": "Kodi Check Previous Episode"
+        "snippet": "Check Previous Episode"
       },
       {
         "id": "script.xbmc.unpausejumpback",
@@ -6052,10 +6433,10 @@
     "addons": [
       {
         "id": "plugin.video.rivedila7",
-        "name": "LA7-LA7Cinema",
+        "name": "LA7 Play",
         "slug": "plugin.video.rivedila7",
         "icon": "/images/addons/omega/plugin.video.rivedila7/resources/icon.png",
-        "snippet": "LA7-LA7Cinema"
+        "snippet": "LA7 Play"
       }
     ],
     "totaladdons": 1
@@ -6130,6 +6511,13 @@
         "snippet": "Generate Smartplaylists from third-party lists."
       },
       {
+        "id": "plugin.video.tubitv",
+        "name": "TubiTV",
+        "slug": "plugin.video.tubitv",
+        "icon": "/images/addons/omega/plugin.video.tubitv/resources/images/icon.png",
+        "snippet": "Tubi TV"
+      },
+      {
         "id": "screensaver.unsplash",
         "name": "Unsplash Photo Screensaver",
         "slug": "screensaver.unsplash",
@@ -6144,7 +6532,7 @@
         "snippet": "Create a screensaver from any Kodi video source."
       }
     ],
-    "totaladdons": 11
+    "totaladdons": 12
   },
   {
     "name": "lusum",
@@ -6707,11 +7095,34 @@
     "totaladdons": 1
   },
   {
+    "name": "McMoobud",
+    "slug": "mcmoobud",
+    "icon": "/images/authors/mcmoobud.webp",
+    "id": "McMoobud",
+    "addons": [
+      {
+        "id": "service.sendspin",
+        "name": "Kodi-Sendspin",
+        "slug": "service.sendspin",
+        "icon": "/images/addons/omega/service.sendspin/resources/icon.png",
+        "snippet": "Turn Kodi into a Music Assistant (Sendspin) speaker"
+      }
+    ],
+    "totaladdons": 1
+  },
+  {
     "name": "mcr222",
     "slug": "mcr222",
     "icon": "/images/authors/mcr222.webp",
     "id": "mcr222",
     "addons": [
+      {
+        "id": "plugin.video.3cat",
+        "name": "3Cat",
+        "slug": "plugin.video.3cat",
+        "icon": "/images/addons/omega/plugin.video.3cat/resources/icon.png",
+        "snippet": "Entertainment, news, documentaries, etc from catalan television 3cat.cat"
+      },
       {
         "id": "plugin.video.rtve",
         "name": "RTVE",
@@ -6720,7 +7131,7 @@
         "snippet": "Entertainment, news, documentaries, etc from spanish television https://www.rtve.es/play/"
       }
     ],
-    "totaladdons": 1
+    "totaladdons": 2
   },
   {
     "name": "MDBList",
@@ -7144,10 +7555,10 @@
     "addons": [
       {
         "id": "game.libretro.blastem",
-        "name": "Sega - Mega Drive - Genesis (BlastEm)",
+        "name": "Sega - MS/GG/MD/CD/32X (BlastEm)",
         "slug": "game.libretro.blastem",
         "icon": "/images/addons/omega/game.libretro.blastem/resources/icon.png",
-        "snippet": "Sega - Mega Drive - Genesis (BlastEm)"
+        "snippet": "Sega - MS/GG/MD/CD/32X (BlastEm)"
       }
     ],
     "totaladdons": 1
@@ -7895,6 +8306,22 @@
         "slug": "plugin.video.picta",
         "icon": "/images/addons/omega/plugin.video.picta/resources/icon.png",
         "snippet": "Picta Plataforma de Contenidos Audiovisuales de Cuba"
+      }
+    ],
+    "totaladdons": 1
+  },
+  {
+    "name": "Oli",
+    "slug": "oli",
+    "icon": "/images/authors/oli.webp",
+    "id": "Oli",
+    "addons": [
+      {
+        "id": "plugin.video.rbtv",
+        "name": "Rocket Beans TV",
+        "slug": "plugin.video.rbtv",
+        "icon": "/images/addons/omega/plugin.video.rbtv/icon.png",
+        "snippet": "Rocket Beans TV media library (unofficial)"
       }
     ],
     "totaladdons": 1
@@ -9026,6 +9453,22 @@
     "totaladdons": 1
   },
   {
+    "name": "radioko",
+    "slug": "radioko",
+    "icon": "/images/authors/radioko.webp",
+    "id": "radioko",
+    "addons": [
+      {
+        "id": "plugin.audio.radioko",
+        "name": "radioko",
+        "slug": "plugin.audio.radioko",
+        "icon": "/images/addons/omega/plugin.audio.radioko/resources/icon.png",
+        "snippet": "Internet radio from around the world"
+      }
+    ],
+    "totaladdons": 1
+  },
+  {
     "name": "randall",
     "slug": "randall",
     "icon": "/images/authors/randall.webp",
@@ -9081,10 +9524,10 @@
     "addons": [
       {
         "id": "script.service.checkpreviousepisode",
-        "name": "Kodi Check Previous Episode",
+        "name": "Check Previous Episode",
         "slug": "script.service.checkpreviousepisode",
         "icon": "/images/addons/omega/script.service.checkpreviousepisode/icon.png",
-        "snippet": "Kodi Check Previous Episode"
+        "snippet": "Check Previous Episode"
       },
       {
         "id": "plugin.video.rocketbeans",
@@ -9215,6 +9658,22 @@
     "totaladdons": 2
   },
   {
+    "name": "Refract Labs",
+    "slug": "refract-labs",
+    "icon": "/images/authors/refract-labs.webp",
+    "id": "Refract Labs",
+    "addons": [
+      {
+        "id": "service.refract",
+        "name": "Refract",
+        "slug": "service.refract",
+        "icon": "/images/addons/omega/service.refract/resources/icon.png",
+        "snippet": "Mark what you watch in Kodi as watched on Refract"
+      }
+    ],
+    "totaladdons": 1
+  },
+  {
     "name": "Regss",
     "slug": "regss",
     "icon": "/images/authors/regss.webp",
@@ -9262,6 +9721,22 @@
     "totaladdons": 1
   },
   {
+    "name": "RenJunJie2003",
+    "slug": "renjunjie2003",
+    "icon": "/images/authors/renjunjie2003.webp",
+    "id": "RenJunJie2003",
+    "addons": [
+      {
+        "id": "weather.china",
+        "name": "中国天气 China Weather",
+        "slug": "weather.china",
+        "icon": "/images/addons/omega/weather.china/icon.png",
+        "snippet": "China Weather: current conditions, multi-day forecast, Chinese city search and official CMA weather alerts"
+      }
+    ],
+    "totaladdons": 1
+  },
+  {
     "name": "requests",
     "slug": "requests",
     "icon": "/images/authors/requests.webp",
@@ -9278,6 +9753,22 @@
     "totaladdons": 1
   },
   {
+    "name": "Riah Studio LLC",
+    "slug": "riah-studio-llc",
+    "icon": "/images/authors/riah-studio-llc.webp",
+    "id": "Riah Studio LLC",
+    "addons": [
+      {
+        "id": "plugin.video.riahtv",
+        "name": "Riah TV",
+        "slug": "plugin.video.riahtv",
+        "icon": "/images/addons/omega/plugin.video.riahtv/resources/icon.png",
+        "snippet": "Free 24/7 comedy channel — classic pioneers and new weird shorts"
+      }
+    ],
+    "totaladdons": 1
+  },
+  {
     "name": "Richard F. Bannister",
     "slug": "richard-f.-bannister",
     "icon": "/images/authors/richard-f.-bannister.webp",
@@ -9289,6 +9780,22 @@
         "slug": "game.libretro.minivmac",
         "icon": "/images/addons/omega/game.libretro.minivmac/resources/icon.png",
         "snippet": "Mac II (minivmac)"
+      }
+    ],
+    "totaladdons": 1
+  },
+  {
+    "name": "Rick Nitsche",
+    "slug": "rick-nitsche",
+    "icon": "/images/authors/rick-nitsche.webp",
+    "id": "Rick Nitsche",
+    "addons": [
+      {
+        "id": "plugin.video.ebibliocat.efilm",
+        "name": "eBiblioCat eFilm",
+        "slug": "plugin.video.ebibliocat.efilm",
+        "icon": "/images/addons/omega/plugin.video.ebibliocat.efilm/resources/icon.png",
+        "snippet": "Unofficial eBiblioCat eFilm movies and series"
       }
     ],
     "totaladdons": 1
@@ -9737,14 +10244,35 @@
     "id": "Rouzax",
     "addons": [
       {
+        "id": "service.chapternotify",
+        "name": "Chapter Notify",
+        "slug": "service.chapternotify",
+        "icon": "/images/addons/omega/service.chapternotify/icon.png",
+        "snippet": "Show chapter notifications during video playback"
+      },
+      {
+        "id": "service.crosswatch",
+        "name": "CrossWatch for Kodi",
+        "slug": "service.crosswatch",
+        "icon": "/images/addons/omega/service.crosswatch/icon.png",
+        "snippet": "Everyone in the household keeps their own watch history, in Kodi and on their own..."
+      },
+      {
         "id": "script.easytv",
         "name": "EasyTV",
         "slug": "script.easytv",
         "icon": "/images/addons/omega/script.easytv/icon.png",
         "snippet": "No scrolling. No deciding. Just watching."
+      },
+      {
+        "id": "script.metamender",
+        "name": "MetaMender",
+        "slug": "script.metamender",
+        "icon": "/images/addons/omega/script.metamender/icon.png",
+        "snippet": "No gaps. No stale scores. Age ratings you can trust."
       }
     ],
-    "totaladdons": 1
+    "totaladdons": 4
   },
   {
     "name": "Rupert Carmichael",
@@ -10061,6 +10589,22 @@
     "totaladdons": 1
   },
   {
+    "name": "saturn76-source",
+    "slug": "saturn76-source",
+    "icon": "/images/authors/saturn76-source.webp",
+    "id": "saturn76-source",
+    "addons": [
+      {
+        "id": "context.thumbnailfromvideo",
+        "name": "Thumbnail from video",
+        "slug": "context.thumbnailfromvideo",
+        "icon": "/images/addons/omega/context.thumbnailfromvideo/resources/icon-v3.png",
+        "snippet": "Pick any frame of a video as its thumbnail"
+      }
+    ],
+    "totaladdons": 1
+  },
+  {
     "name": "schapplm",
     "slug": "schapplm",
     "icon": "/images/authors/schapplm.webp",
@@ -10162,6 +10706,38 @@
     "totaladdons": 1
   },
   {
+    "name": "Seadog McGrog",
+    "slug": "seadog-mcgrog",
+    "icon": "/images/authors/seadog-mcgrog.webp",
+    "id": "Seadog McGrog",
+    "addons": [
+      {
+        "id": "script.cablebox42",
+        "name": "CableBox 42",
+        "slug": "script.cablebox42",
+        "icon": "/images/addons/omega/script.cablebox42/resources/media/icon.png",
+        "snippet": "Retro cable TV from your own library - flip channels, not menus."
+      }
+    ],
+    "totaladdons": 1
+  },
+  {
+    "name": "Seenr",
+    "slug": "seenr",
+    "icon": "/images/authors/seenr.webp",
+    "id": "Seenr",
+    "addons": [
+      {
+        "id": "service.seenr",
+        "name": "Seenr",
+        "slug": "service.seenr",
+        "icon": "/images/addons/omega/service.seenr/icon.png",
+        "snippet": "Send what you watch in Kodi to Seenr"
+      }
+    ],
+    "totaladdons": 1
+  },
+  {
     "name": "Sergey Dudanov",
     "slug": "sergey-dudanov",
     "icon": "/images/authors/sergey-dudanov.webp",
@@ -10173,6 +10749,22 @@
         "slug": "plugin.audio.zophar",
         "icon": "/images/addons/omega/plugin.audio.zophar/resources/icon.png",
         "snippet": "Zophar's Domain Music Add-on"
+      }
+    ],
+    "totaladdons": 1
+  },
+  {
+    "name": "SermonIndex.net",
+    "slug": "sermonindex.net",
+    "icon": "/images/authors/sermonindex.net.webp",
+    "id": "SermonIndex.net",
+    "addons": [
+      {
+        "id": "plugin.video.sermonindex",
+        "name": "SermonIndex",
+        "slug": "plugin.video.sermonindex",
+        "icon": "/images/addons/omega/plugin.video.sermonindex/resources/icon.png",
+        "snippet": "Sermons and revival preaching from SermonIndex.net"
       }
     ],
     "totaladdons": 1
@@ -10340,7 +10932,7 @@
         "name": "Simkl TV Tracker",
         "slug": "script.simkl",
         "icon": "/images/addons/omega/script.simkl/resources/icon.png",
-        "snippet": "Simkl Scrobbler with AI file detection system"
+        "snippet": "Simkl scrobbler: real-time tracking, watched marks and history import"
       }
     ],
     "totaladdons": 1
@@ -11049,6 +11641,22 @@
     "totaladdons": 11
   },
   {
+    "name": "SubDL",
+    "slug": "subdl",
+    "icon": "/images/authors/subdl.webp",
+    "id": "SubDL",
+    "addons": [
+      {
+        "id": "service.subtitles.subdl",
+        "name": "SubDL",
+        "slug": "service.subtitles.subdl",
+        "icon": "/images/addons/omega/service.subtitles.subdl/icon.png",
+        "snippet": "Subtitles from SubDL.com"
+      }
+    ],
+    "totaladdons": 1
+  },
+  {
     "name": "Subtis",
     "slug": "subtis",
     "icon": "/images/authors/subtis.webp",
@@ -11181,13 +11789,6 @@
     "id": "t1m",
     "addons": [
       {
-        "id": "plugin.video.aswim",
-        "name": "Adult Swim",
-        "slug": "plugin.video.aswim",
-        "icon": "/images/addons/omega/plugin.video.aswim/resources/icon.png",
-        "snippet": "Adult Swim"
-      },
-      {
         "id": "plugin.video.buzzr",
         "name": "BUZZR Live",
         "slug": "plugin.video.buzzr",
@@ -11314,20 +11915,6 @@
         "snippet": "PBS Kids"
       },
       {
-        "id": "plugin.video.popcornflix",
-        "name": "Popcornflix",
-        "slug": "plugin.video.popcornflix",
-        "icon": "/images/addons/omega/plugin.video.popcornflix/resources/icon.png",
-        "snippet": "Popcornflix.com Video Addon"
-      },
-      {
-        "id": "plugin.video.shoutfactorytv",
-        "name": "Shout Factory TV",
-        "slug": "plugin.video.shoutfactorytv",
-        "icon": "/images/addons/omega/plugin.video.shoutfactorytv/resources/icon.png",
-        "snippet": "Shout Factory TV Video Addon"
-      },
-      {
         "id": "script.module.t1mlib",
         "name": "t1m Library Routines",
         "slug": "script.module.t1mlib",
@@ -11384,7 +11971,7 @@
         "snippet": "WRAL Local Weather and News"
       }
     ],
-    "totaladdons": 29
+    "totaladdons": 26
   },
   {
     "name": "takoi",
@@ -12265,6 +12852,13 @@
         "snippet": "Icelandic language pack"
       },
       {
+        "id": "script.module.imdbratings",
+        "name": "IMDb Ratings",
+        "slug": "script.module.imdbratings",
+        "icon": "/images/default-addon.webp",
+        "snippet": "IMDb ratings for add-ons"
+      },
+      {
         "id": "metadata.common.imdb.com",
         "name": "IMDB Scraper Library",
         "slug": "metadata.common.imdb.com",
@@ -12582,6 +13176,13 @@
         "snippet": "NES Four Score"
       },
       {
+        "id": "game.controller.3ds",
+        "name": "Nintendo 3DS",
+        "slug": "game.controller.3ds",
+        "icon": "/images/addons/omega/game.controller.3ds/resources/icon.png",
+        "snippet": "Nintendo 3DS"
+      },
+      {
         "id": "game.controller.n64",
         "name": "Nintendo 64 Controller",
         "slug": "game.controller.n64",
@@ -12601,6 +13202,13 @@
         "slug": "game.controller.gamecube",
         "icon": "/images/addons/omega/game.controller.gamecube/resources/icon.png",
         "snippet": "Nintendo GameCube controller"
+      },
+      {
+        "id": "game.controller.switch.pro",
+        "name": "Nintendo Switch Pro Controller",
+        "slug": "game.controller.switch.pro",
+        "icon": "/images/addons/omega/game.controller.switch.pro/resources/icon.png",
+        "snippet": "Nintendo Switch Pro Controller"
       },
       {
         "id": "game.controller.vb",
@@ -12726,6 +13334,20 @@
         "slug": "game.controller.ps.dualshock",
         "icon": "/images/addons/omega/game.controller.ps.dualshock/resources/icon.png",
         "snippet": "PlayStation DualShock"
+      },
+      {
+        "id": "game.controller.ps3.dualshock3",
+        "name": "PlayStation DualShock 3",
+        "slug": "game.controller.ps3.dualshock3",
+        "icon": "/images/addons/omega/game.controller.ps3.dualshock3/resources/icon.png",
+        "snippet": "PlayStation DualShock 3"
+      },
+      {
+        "id": "game.controller.ps4.dualshock4",
+        "name": "PlayStation DualShock 4",
+        "slug": "game.controller.ps4.dualshock4",
+        "icon": "/images/addons/omega/game.controller.ps4.dualshock4/resources/icon.png",
+        "snippet": "PlayStation DualShock 4"
       },
       {
         "id": "game.controller.ps.gamepad",
@@ -12858,6 +13480,13 @@
         "slug": "audiodecoder.sacd",
         "icon": "/images/addons/omega/audiodecoder.sacd/icon.png",
         "snippet": "Super Audio CD ISO image"
+      },
+      {
+        "id": "resource.language.sc_it",
+        "name": "Sardinian",
+        "slug": "resource.language.sc_it",
+        "icon": "/images/addons/omega/resource.language.sc_it/icon.png",
+        "snippet": "Sardinian language pack"
       },
       {
         "id": "game.controller.saturn.arcade.racer",
@@ -13287,6 +13916,13 @@
         "snippet": "Vortex Visualization from XBOX package"
       },
       {
+        "id": "game.controller.supervision",
+        "name": "Watara Supervision",
+        "slug": "game.controller.supervision",
+        "icon": "/images/addons/omega/game.controller.supervision/resources/icon.png",
+        "snippet": "Watara Supervision"
+      },
+      {
         "id": "resource.images.weatherfanart.faded",
         "name": "Weather Fanart - Faded",
         "slug": "resource.images.weatherfanart.faded",
@@ -13372,11 +14008,32 @@
         "snippet": "Welsh language pack"
       },
       {
+        "id": "game.controller.wii.classic",
+        "name": "Wii Classic Controller",
+        "slug": "game.controller.wii.classic",
+        "icon": "/images/addons/omega/game.controller.wii.classic/resources/icon.png",
+        "snippet": "Wii Classic Controller"
+      },
+      {
         "id": "game.controller.wiimote",
         "name": "Wii Remote Controller",
         "slug": "game.controller.wiimote",
         "icon": "/images/addons/omega/game.controller.wiimote/resources/icon.png",
         "snippet": "Wii Remote controller"
+      },
+      {
+        "id": "game.controller.wiiu.gamepad",
+        "name": "Wii U GamePad",
+        "slug": "game.controller.wiiu.gamepad",
+        "icon": "/images/addons/omega/game.controller.wiiu.gamepad/resources/icon.png",
+        "snippet": "Wii U GamePad"
+      },
+      {
+        "id": "game.controller.wiiu.pro",
+        "name": "Wii U Pro Controller",
+        "slug": "game.controller.wiiu.pro",
+        "icon": "/images/addons/omega/game.controller.wiiu.pro/resources/icon.png",
+        "snippet": "Wii U Pro Controller"
       },
       {
         "id": "game.controller.ws",
@@ -13393,7 +14050,7 @@
         "snippet": "Xbox 360 Controller"
       }
     ],
-    "totaladdons": 256
+    "totaladdons": 266
   },
   {
     "name": "Team Kodi: Memphiz",
@@ -13528,10 +14185,10 @@
     "addons": [
       {
         "id": "plugin.video.rivedila7",
-        "name": "LA7-LA7Cinema",
+        "name": "LA7 Play",
         "slug": "plugin.video.rivedila7",
         "icon": "/images/addons/omega/plugin.video.rivedila7/resources/icon.png",
-        "snippet": "LA7-LA7Cinema"
+        "snippet": "LA7 Play"
       },
       {
         "id": "plugin.video.repubblicaitaliana",
@@ -14064,6 +14721,22 @@
     "totaladdons": 1
   },
   {
+    "name": "Underground Media Management s.r.o.",
+    "slug": "underground-media-management-s.r.o.",
+    "icon": "/images/authors/underground-media-management-s.r.o..webp",
+    "id": "Underground Media Management s.r.o.",
+    "addons": [
+      {
+        "id": "plugin.audio.zunradio",
+        "name": "ZUN rádio",
+        "slug": "plugin.audio.zunradio",
+        "icon": "/images/addons/omega/plugin.audio.zunradio/resources/icon.png",
+        "snippet": "Live stream of ZUN radio with the track now playing"
+      }
+    ],
+    "totaladdons": 1
+  },
+  {
     "name": "Unfledged",
     "slug": "unfledged",
     "icon": "/images/authors/unfledged.webp",
@@ -14381,6 +15054,22 @@
         "name": "Movie Genre Fanart - Panel",
         "slug": "resource.images.moviegenrefanart.panel",
         "icon": "/images/default-addon.webp"
+      }
+    ],
+    "totaladdons": 1
+  },
+  {
+    "name": "WatchNPlay",
+    "slug": "watchnplay",
+    "icon": "/images/authors/watchnplay.webp",
+    "id": "WatchNPlay",
+    "addons": [
+      {
+        "id": "service.watchnplay",
+        "name": "WatchNPlay",
+        "slug": "service.watchnplay",
+        "icon": "/images/addons/omega/service.watchnplay/resources/icon.png",
+        "snippet": "Sync what you watch in Kodi with WatchNPlay"
       }
     ],
     "totaladdons": 1
@@ -14717,6 +15406,22 @@
       }
     ],
     "totaladdons": 2
+  },
+  {
+    "name": "yorah",
+    "slug": "yorah",
+    "icon": "/images/authors/yorah.webp",
+    "id": "yorah",
+    "addons": [
+      {
+        "id": "script.litebox",
+        "name": "litebox Script",
+        "slug": "script.litebox",
+        "icon": "/images/addons/omega/script.litebox/resources/icon.png",
+        "snippet": "colour matching tools"
+      }
+    ],
+    "totaladdons": 1
   },
   {
     "name": "ytdl-org",

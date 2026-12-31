@@ -264,7 +264,8 @@ collections:
           value_type: "int",
         }
   - name: "store"
-    label: "Store"
+    label: "Store (paused)"
+    description: "The merch store is paused: these items are not shown anywhere on the site, and /store redirects to /donate. Do not add the store-cta section to pages until the store returns."
     label_singular: "Item"
     extension: "yaml"
     folder: "src/data/yaml/store"
