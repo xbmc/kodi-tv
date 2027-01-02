@@ -1,8 +1,16 @@
 import React from "react";
 import type { Sponsor } from "../hooks/Sponsors";
 import { SponsorFooterList } from "./SponsorList";
+import { defaultLocale, localizePath, type Locale } from "../i18n";
 
-function Footer({ sponsors }: { sponsors: Sponsor[] }) {
+function Footer({
+  sponsors,
+  locale = defaultLocale,
+}: {
+  sponsors: Sponsor[];
+  locale?: Locale;
+}) {
+  const path = (url: string) => localizePath(url, locale);
   const orderedSponsors: Sponsor[] = sponsors
     .filter(a => a.sponsor_type === "Financial")
     .concat(sponsors.filter(a => a.sponsor_type === "Infrastructure"));
@@ -11,79 +19,76 @@ function Footer({ sponsors }: { sponsors: Sponsor[] }) {
   return (
     <>
       <footer
+        lang={locale}
         className="bg-kodibg-deep text-gray-400 relative"
         aria-labelledby="footerHeading"
       >
         <div className="absolute inset-0 bg-gradient-to-b from-transparent to-black/20 pointer-events-none"></div>
         <h2 id="footerHeading" className="sr-only">
-          Footer
+          {locale === "sv" ? "Sidfot" : "Footer"}
         </h2>
         <div className="relative max-w-7xl mx-auto py-10 px-4 sm:px-6 lg:py-16 lg:px-8">
           <div className="xl:grid xl:grid-cols-3 xl:gap-8">
             <div className="space-y-8 xl:col-span-1">
               <p className="text-gray-400 text-sm leading-relaxed">
-                Kodi is a free and open source media player application developed by
-                the Kodi Foundation, a non-profit technology consortium. Kodi is
-                available for multiple operating-systems and hardware platforms,
-                featuring a 10-foot user interface for use with televisions and
-                remote controls. It allows users to play and view most videos, music,
-                podcasts, and other digital media files from local and network
-                storage media and the internet.
+                {locale === "sv"
+                  ? "Kodi är en fri mediespelare med öppen källkod som utvecklas av Kodi Foundation, en ideell teknikorganisation. Kodi finns för flera operativsystem och hårdvaruplattformar och har ett gränssnitt som är anpassat för tv och fjärrkontroll. Det går att spela upp de flesta videor, musikinspelningar, poddar och andra digitala mediefiler från lokala lagringsmedier, nätverk och internet."
+                  : "Kodi is a free and open source media player application developed by the Kodi Foundation, a non-profit technology consortium. Kodi is available for multiple operating-systems and hardware platforms, featuring a 10-foot user interface for use with televisions and remote controls. It allows users to play and view most videos, music, podcasts, and other digital media files from local and network storage media and the internet."}
               </p>
             </div>
             <div className="mt-12 grid grid-cols-2 gap-8 xl:mt-0 xl:col-span-2">
               <div className="md:grid md:grid-cols-2 md:gap-8">
                 <div>
                   <h3 className="text-xs font-semibold text-kodi-lighter tracking-widest uppercase font-display">
-                    About
+                    {locale === "sv" ? "Om" : "About"}
                   </h3>
                   <ul className="mt-4 space-y-3">
                     <li>
                       <a
-                        href="/about/foundation"
+                        href={path("/about/foundation")}
                         className="text-sm text-gray-400 hover:text-gray-50 transition-colors duration-300"
                       >
-                        Kodi Foundation
+                        {locale === "sv" ? "Kodi Foundation" : "Kodi Foundation"}
                       </a>
                     </li>
                     <li>
                       <a
-                        href="/about/team"
+                        href={path("/about/team")}
                         className="text-sm text-gray-400 hover:text-gray-50 transition-colors duration-300"
                       >
-                        Kodi Team
+                        {locale === "sv" ? "Kodi-teamet" : "Kodi Team"}
                       </a>
                     </li>
                     <li>
                       <a
-                        href="/about/sponsors"
+                        href={path("/about/sponsors")}
                         className="text-sm text-gray-400 hover:text-gray-50 transition-colors duration-300"
                       >
-                        Sponsorship
+                        {locale === "sv" ? "Sponsring" : "Sponsorship"}
                       </a>
                     </li>
                     <li>
                       <a
-                        href="/about/terms-of-service"
+                        href={path("/about/terms-of-service")}
                         className="text-sm text-gray-400 hover:text-gray-50 transition-colors duration-300"
                       >
-                        Terms of Service
+                        {locale === "sv" ? "Användarvillkor" : "Terms of Service"}
                       </a>
                     </li>
                     <li>
                       <a
-                        href="/about/privacy-policy"
+                        href={path("/about/privacy-policy")}
                         className="text-sm text-gray-400 hover:text-gray-50 transition-colors duration-300"
                       >
-                        Privacy Policy
+                        {locale === "sv" ? "Integritetspolicy" : "Privacy Policy"}
                       </a>
                     </li>
                     <li>
                       <a
-                        href="/about/dmca"
+                        href={path("/about/dmca")}
                         className="text-sm text-gray-400 hover:text-gray-50 transition-colors duration-300"
                       >
-                        DMCA Policy
+                        {locale === "sv" ? "DMCA-policy" : "DMCA Policy"}
                       </a>
                     </li>
                     <li>
@@ -100,7 +105,7 @@ function Footer({ sponsors }: { sponsors: Sponsor[] }) {
                 </div>
                 <div className="mt-12 md:mt-0">
                   <h3 className="text-xs font-semibold text-kodi-lighter tracking-widest uppercase font-display">
-                    Sponsors
+                    {locale === "sv" ? "Sponsorer" : "Sponsors"}
                   </h3>
                   <ul className="mt-4 space-y-3">
                     <SponsorFooterList sponsors={orderedSponsors} />
@@ -110,7 +115,7 @@ function Footer({ sponsors }: { sponsors: Sponsor[] }) {
               <div className="md:grid md:grid-cols-2 md:gap-8">
                 <div>
                   <h3 className="text-xs font-semibold text-kodi-lighter tracking-widest uppercase font-display">
-                    Friends
+                    {locale === "sv" ? "Vänner" : "Friends"}
                   </h3>
                   <ul className="mt-4 space-y-3">
                     <li>
@@ -217,7 +222,7 @@ function Footer({ sponsors }: { sponsors: Sponsor[] }) {
                 </div>
                 <div className="mt-12 md:mt-0">
                   <h3 className="text-xs font-semibold text-kodi-lighter tracking-widest uppercase font-display">
-                    Social
+                    {locale === "sv" ? "Sociala medier" : "Social"}
                   </h3>
                   <ul className="mt-4 space-y-3">
                     <li>
@@ -244,7 +249,7 @@ function Footer({ sponsors }: { sponsors: Sponsor[] }) {
                       <a
                         target="_blank"
                         rel="noreferrer"
-                        href="/rss.xml"
+                        href={path("/rss.xml")}
                         className="text-sm text-gray-400 hover:text-gray-50 transition-colors duration-300"
                       >
                         RSS
@@ -267,7 +272,7 @@ function Footer({ sponsors }: { sponsors: Sponsor[] }) {
           </div>
           <div className="mt-12 border-t border-white/10 pt-8">
             <p className="text-sm text-gray-500 xl:text-center">
-              &copy;{year} The Kodi Foundation. All rights reserved. Powered by{" "}
+              &copy;{year} {locale === "sv" ? "Kodi Foundation. Alla rättigheter förbehållna. Drivs med" : "The Kodi Foundation. All rights reserved. Powered by"}{" "}
               <a
                 className="text-gray-400 hover:text-gray-50 underline underline-offset-2 transition-colors duration-300"
                 target="_blank"
